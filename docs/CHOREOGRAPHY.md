@@ -106,4 +106,7 @@
 | Interval Timer | Native start/pause, skip and reset buttons | Optical sweep depletes per phase and changes color on phase transition | Pause freezes time; reset restores work phase |
 | Start Time | Native half-hour time field | The opening time gate moves across the schedule | Earlier start restores duration |
 | End Time | Native half-hour time field | The closing time gate tracks schedule end | Earlier end retracts the schedule fill |
+| Time Window | Two native time fields | Two optical gates define the real selected interval | Changing either boundary updates interval atomically |
+| Date Range | Two native date fields | A light strip marks the duration in day cells | Shortening the range retracts filled cells |
+| Duration Stepper | Native increment and decrement buttons | Optical duration cells expand or retract | Decrement restores earlier duration |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
