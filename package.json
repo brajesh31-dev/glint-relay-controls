@@ -129,7 +129,10 @@
     "./glint-dismiss-notice": "./controls/glint-dismiss-notice.js",
     "./glint-undo-dismissal": "./controls/glint-undo-dismissal.js",
     "./glint-status-light": "./controls/glint-status-light.js",
-    "./glint-linear-progress": "./controls/glint-linear-progress.js"
+    "./glint-linear-progress": "./controls/glint-linear-progress.js",
+    "./glint-circular-progress": "./controls/glint-circular-progress.js",
+    "./glint-milestone-progress": "./controls/glint-milestone-progress.js",
+    "./glint-skeleton-preference": "./controls/glint-skeleton-preference.js"
   },
   "files": [
     "controls",
