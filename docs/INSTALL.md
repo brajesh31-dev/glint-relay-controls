@@ -76,5 +76,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Jump to Top | npm install @brajesh31-dev/glint-jump-to-top |
 | Step Progress | npm install @brajesh31-dev/glint-step-progress |
 | Tab Cut | npm install @brajesh31-dev/glint-tab-cut |
+| Section Index | npm install @brajesh31-dev/glint-section-index |
+| Search Reveal | npm install @brajesh31-dev/glint-search-reveal |
+| Modal Review | npm install @brajesh31-dev/glint-modal-review |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
