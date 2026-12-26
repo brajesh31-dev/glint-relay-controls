@@ -52,4 +52,7 @@
 | Clip End | Native integer range | A right-edge shutter masks the excluded suffix | Increasing end restores the waveform |
 | Frame Stepper | Native stepper buttons | The optical exposure iris rotates per frame | Previous restores exact earlier frame |
 | Play/Pause Motion | Native toggle button | A live light moves on a rail only when playing | Pause preserves the actual playhead |
+| Loop Preference | Native checkbox | Loop path draws to completion | Loop opens when disabled |
+| Playback Direction | Native radio group | Direction arrow and streaks flip together | Selecting original direction reverses the effect |
+| Timeline Zoom | Native zoom in and out buttons | Optical ruler recalibrates | Zoom out restores actual time scale |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
