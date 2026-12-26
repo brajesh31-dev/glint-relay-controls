@@ -23,5 +23,8 @@ export const ITEMS=[
 {"slug": "glint-star-rating-burst", "tag": "glint-star-rating-burst", "title": "Star Rating Burst", "description": "A precise impact-burst ray tracks the true native star rating."},
 {"slug": "glint-fractional-rating", "tag": "glint-fractional-rating", "title": "Fractional Rating", "description": "Half-filled native rating stars follow exact half-step input and a traveling light ray."},
 {"slug": "glint-grid-position", "tag": "glint-grid-position", "title": "Grid Position", "description": "A glint travels across the true nine-position anchor grid."},
-{"slug": "glint-compass-choice", "tag": "glint-compass-choice", "title": "Compass Choice", "description": "The two-color needle pivots to an actual native direction selection."}
+{"slug": "glint-compass-choice", "tag": "glint-compass-choice", "title": "Compass Choice", "description": "The two-color needle pivots to an actual native direction selection."},
+{"slug": "glint-choice-tokens", "tag": "glint-choice-tokens", "title": "Choice Tokens", "description": "Each selected light sigil rotates and brightens on a real independent choice."},
+{"slug": "glint-select-all-beam", "tag": "glint-select-all-beam", "title": "Select All Beam", "description": "A light beam extends to the true selected count and supports native mixed-state selection."},
+{"slug": "glint-mixed-state-check", "tag": "glint-mixed-state-check", "title": "Mixed-state Check", "description": "Two light strokes join, retract or remain partial according to true three-state selection."}
 ];
