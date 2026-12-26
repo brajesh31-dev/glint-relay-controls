@@ -72,7 +72,10 @@
     "./glint-focus-distance": "./controls/glint-focus-distance.js",
     "./glint-accordion-iris": "./controls/glint-accordion-iris.js",
     "./glint-disclosure-lens": "./controls/glint-disclosure-lens.js",
-    "./glint-edge-drawer": "./controls/glint-edge-drawer.js"
+    "./glint-edge-drawer": "./controls/glint-edge-drawer.js",
+    "./glint-local-menu": "./controls/glint-local-menu.js",
+    "./glint-context-popover": "./controls/glint-context-popover.js",
+    "./glint-focus-tooltip": "./controls/glint-focus-tooltip.js"
   },
   "files": [
     "controls",
