@@ -61,4 +61,7 @@
 | Color Layer Reveal | Native checkbox | Color layer wipes across the ink drawing | The entire color layer retracts |
 | Pan Position | Native bipolar range | Scenery tracks the camera pan | Returning center restores original framing |
 | Focus Distance | Native discrete range | Blur migrates between three depth planes | Previous plane returns to sharp focus |
+| Accordion Iris | Native disclosure buttons | Iris opens and panel expands | The same panel closes; other panels remain inert |
+| Disclosure Lens | Native button with aria-expanded | Lens enlarges and opens the content region | Lens and content fold back |
+| Edge Drawer | Native button and dialog | A side-lit panel slides in | Escape or Close restores trigger focus |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
