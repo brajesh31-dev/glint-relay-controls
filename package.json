@@ -24,7 +24,10 @@
     "./glint-lock-preference": "./controls/glint-lock-preference.js",
     "./glint-rewind-action": "./controls/glint-rewind-action.js",
     "./glint-keyboard-motion-preference": "./controls/glint-keyboard-motion-preference.js",
-    "./glint-reset-lens": "./controls/glint-reset-lens.js"
+    "./glint-reset-lens": "./controls/glint-reset-lens.js",
+    "./glint-lens-radio-group": "./controls/glint-lens-radio-group.js",
+    "./glint-three-way-relay": "./controls/glint-three-way-relay.js",
+    "./glint-segmented-spectrum": "./controls/glint-segmented-spectrum.js"
   },
   "files": [
     "controls",
