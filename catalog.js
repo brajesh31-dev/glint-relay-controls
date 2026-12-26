@@ -68,5 +68,8 @@ export const ITEMS=[
 {"slug": "glint-focus-tooltip", "tag": "glint-focus-tooltip", "title": "Focus Tooltip", "description": "Reveal genuine keyboard guidance on focus, hover or explicit activation."},
 {"slug": "glint-page-flip", "tag": "glint-page-flip", "title": "Page Flip", "description": "A miniature native previous/next control flips a two-sided original optical leaf."},
 {"slug": "glint-carousel-rail", "tag": "glint-carousel-rail", "title": "Carousel Rail", "description": "A real bounded 3-slide carousel with button and swipe selection."},
-{"slug": "glint-breadcrumb-ray", "tag": "glint-breadcrumb-ray", "title": "Breadcrumb Ray", "description": "A local breadcrumb control emits path navigation events and shows its active path."}
+{"slug": "glint-breadcrumb-ray", "tag": "glint-breadcrumb-ray", "title": "Breadcrumb Ray", "description": "A local breadcrumb control emits path navigation events and shows its active path."},
+{"slug": "glint-jump-to-top", "tag": "glint-jump-to-top", "title": "Jump to Top", "description": "A native jump button scrolls an actual local article viewport to its start."},
+{"slug": "glint-step-progress", "tag": "glint-step-progress", "title": "Step Progress", "description": "Select a real active step while the optical progress line tracks it."},
+{"slug": "glint-tab-cut", "tag": "glint-tab-cut", "title": "Tab Cut", "description": "Accessible tabs with distinct real content panels and roving keyboard focus."}
 ];
