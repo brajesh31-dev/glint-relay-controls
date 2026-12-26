@@ -35,5 +35,8 @@ export const ITEMS=[
 {"slug": "glint-hue-prism", "tag": "glint-hue-prism", "title": "Hue Prism", "description": "Refracted light rays adopt the actual native hue value."},
 {"slug": "glint-saturation-beam", "tag": "glint-saturation-beam", "title": "Saturation Beam", "description": "Original diamond and light rays take the true saturation value."},
 {"slug": "glint-lightness-range", "tag": "glint-lightness-range", "title": "Lightness Range", "description": "A cel-lit sphere brightens or darkens with the exact lightness value."},
-{"slug": "glint-opacity-shutter", "tag": "glint-opacity-shutter", "title": "Opacity Shutter", "description": "A real cel overlay changes transparency over a checkerboard at the selected opacity."}
+{"slug": "glint-opacity-shutter", "tag": "glint-opacity-shutter", "title": "Opacity Shutter", "description": "A real cel overlay changes transparency over a checkerboard at the selected opacity."},
+{"slug": "glint-contrast-slider", "tag": "glint-contrast-slider", "title": "Contrast Slider", "description": "A real grayscale foreground changes against white with a computed WCAG contrast ratio."},
+{"slug": "glint-zoom-lens", "tag": "glint-zoom-lens", "title": "Zoom Lens", "description": "An original cel glint enlarges within an optical lens at the true magnification."},
+{"slug": "glint-quantity-stepper", "tag": "glint-quantity-stepper", "title": "Quantity Stepper", "description": "Light packets rise and fall with the actual bounded quantity."}
 ];
