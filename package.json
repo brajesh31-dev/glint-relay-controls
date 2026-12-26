@@ -114,7 +114,10 @@
     "./glint-stopwatch": "./controls/glint-stopwatch.js",
     "./glint-interval-timer": "./controls/glint-interval-timer.js",
     "./glint-start-time": "./controls/glint-start-time.js",
-    "./glint-end-time": "./controls/glint-end-time.js"
+    "./glint-end-time": "./controls/glint-end-time.js",
+    "./glint-time-window": "./controls/glint-time-window.js",
+    "./glint-date-range": "./controls/glint-date-range.js",
+    "./glint-duration-stepper": "./controls/glint-duration-stepper.js"
   },
   "files": [
     "controls",
