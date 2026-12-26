@@ -29,5 +29,8 @@ export const ITEMS=[
 {"slug": "glint-mixed-state-check", "tag": "glint-mixed-state-check", "title": "Mixed-state Check", "description": "Two light strokes join, retract or remain partial according to true three-state selection."},
 {"slug": "glint-option-chips", "tag": "glint-option-chips", "title": "Option Chips", "description": "Light-layer chips gain a glowing inner point only when the actual native checkbox is selected."},
 {"slug": "glint-category-filter", "tag": "glint-category-filter", "title": "Category Filter", "description": "Actual local category selection filters the small sample list; matching shapes appear in a light sweep."},
-{"slug": "glint-multi-select-counter", "tag": "glint-multi-select-counter", "title": "Multi-select Counter", "description": "Three luminous count cells track the bounded actual selection set, disabling unavailable options."}
+{"slug": "glint-multi-select-counter", "tag": "glint-multi-select-counter", "title": "Multi-select Counter", "description": "Three luminous count cells track the bounded actual selection set, disabling unavailable options."},
+{"slug": "glint-step-interval", "tag": "glint-step-interval", "title": "Step Interval", "description": "An optical carrier moves between exact five-second steps while the cells illuminate."},
+{"slug": "glint-paired-bound-range", "tag": "glint-paired-bound-range", "title": "Paired Bound Range", "description": "A gradient light beam spans two independently constrained real bounds."},
+{"slug": "glint-hue-prism", "tag": "glint-hue-prism", "title": "Hue Prism", "description": "Refracted light rays adopt the actual native hue value."}
 ];
