@@ -130,4 +130,7 @@
 | Undo Local Change | Native increase and undo buttons | Optical cells restore previous state | Undo pops exactly the last saved value |
 | Confirmed Snapshot | Native select and confirm button | Confirmed optical swatch turns and changes color | Changing draft preserves prior snapshot until confirmed |
 | Draft Save | Native textarea and save button | Local sheet drops into the tray only after saving | Reset discards the unsaved draft back to saved value |
+| Draft Discard | Native textarea and discard button | Optical rewind symbol reacts to actual discard | New edits enable discard again |
+| Sort Direction | Native toggle button | Sort arrow reverses and numerical order updates | Opposite choice restores actual ascending order |
+| Stable Table Sort | Native column sort button | Rows settle into actual sorted order | Opposite sort retains equal-key order |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
