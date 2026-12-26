@@ -87,7 +87,10 @@
     "./glint-modal-review": "./controls/glint-modal-review.js",
     "./glint-clear-input": "./controls/glint-clear-input.js",
     "./glint-character-meter": "./controls/glint-character-meter.js",
-    "./glint-textarea-grow": "./controls/glint-textarea-grow.js"
+    "./glint-textarea-grow": "./controls/glint-textarea-grow.js",
+    "./glint-live-filter": "./controls/glint-live-filter.js",
+    "./glint-tag-entry": "./controls/glint-tag-entry.js",
+    "./glint-label-commit": "./controls/glint-label-commit.js"
   },
   "files": [
     "controls",
