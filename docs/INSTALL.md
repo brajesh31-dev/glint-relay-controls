@@ -1,12 +1,17 @@
 # Installation
 Copy one JS module and import it from a native module script. No asset folders or runtime dependencies.
 
+For packages published to GitHub Packages, configure the scope registry and authenticate using credentials with read access. Do not place any credentials in source.
+
+```ini
+@brajesh31-dev:registry=https://npm.pkg.github.com
+```
+
 | Control | GitHub Packages command |
 |---|---|
 | Relay Switch | npm install @brajesh31-dev/glint-relay-switch |
 | Arc Clamp Checkbox | npm install @brajesh31-dev/glint-arc-clamp-checkbox |
 | Prism Seek | npm install @brajesh31-dev/glint-prism-seek |
-
 | Crescent Action Button | npm install @brajesh31-dev/glint-crescent-action-button |
 | Charge Hold Button | npm install @brajesh31-dev/glint-charge-hold-button |
 | Double Pulse Action | npm install @brajesh31-dev/glint-double-pulse-action |
@@ -148,5 +153,6 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Line Spacing | npm install @brajesh31-dev/glint-line-spacing |
 | Motion Strength | npm install @brajesh31-dev/glint-motion-strength |
 | Theme Preference | npm install @brajesh31-dev/glint-theme-preference |
+| Final Review | npm install @brajesh31-dev/glint-final-review |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
