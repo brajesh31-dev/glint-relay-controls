@@ -20,5 +20,8 @@ export const ITEMS=[
 {"slug": "glint-segmented-spectrum", "tag": "glint-segmented-spectrum", "title": "Segmented Spectrum", "description": "A chromatic light sweep moves between real color-treatment choices."},
 {"slug": "glint-dropdown-beam", "tag": "glint-dropdown-beam", "title": "Dropdown Beam", "description": "The optical arrow pivots and a light beam unfolds real selection options."},
 {"slug": "glint-color-swatch-relay", "tag": "glint-color-swatch-relay", "title": "Color Swatch Relay", "description": "A light ring travels between the chosen actual color swatches."},
-{"slug": "glint-star-rating-burst", "tag": "glint-star-rating-burst", "title": "Star Rating Burst", "description": "A precise impact-burst ray tracks the true native star rating."}
+{"slug": "glint-star-rating-burst", "tag": "glint-star-rating-burst", "title": "Star Rating Burst", "description": "A precise impact-burst ray tracks the true native star rating."},
+{"slug": "glint-fractional-rating", "tag": "glint-fractional-rating", "title": "Fractional Rating", "description": "Half-filled native rating stars follow exact half-step input and a traveling light ray."},
+{"slug": "glint-grid-position", "tag": "glint-grid-position", "title": "Grid Position", "description": "A glint travels across the true nine-position anchor grid."},
+{"slug": "glint-compass-choice", "tag": "glint-compass-choice", "title": "Compass Choice", "description": "The two-color needle pivots to an actual native direction selection."}
 ];
