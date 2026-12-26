@@ -70,5 +70,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Local Menu | npm install @brajesh31-dev/glint-local-menu |
 | Context Popover | npm install @brajesh31-dev/glint-context-popover |
 | Focus Tooltip | npm install @brajesh31-dev/glint-focus-tooltip |
+| Page Flip | npm install @brajesh31-dev/glint-page-flip |
+| Carousel Rail | npm install @brajesh31-dev/glint-carousel-rail |
+| Breadcrumb Ray | npm install @brajesh31-dev/glint-breadcrumb-ray |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
