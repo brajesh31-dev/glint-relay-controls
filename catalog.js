@@ -74,5 +74,8 @@ export const ITEMS=[
 {"slug": "glint-tab-cut", "tag": "glint-tab-cut", "title": "Tab Cut", "description": "Accessible tabs with distinct real content panels and roving keyboard focus."},
 {"slug": "glint-section-index", "tag": "glint-section-index", "title": "Section Index", "description": "Select or scroll to a real local content section; the light index follows the current section."},
 {"slug": "glint-search-reveal", "tag": "glint-search-reveal", "title": "Search Reveal", "description": "A real expandable search input with actual form value and search event."},
-{"slug": "glint-modal-review", "tag": "glint-modal-review", "title": "Modal Review", "description": "A native modal confirmation that records only the user's local decision."}
+{"slug": "glint-modal-review", "tag": "glint-modal-review", "title": "Modal Review", "description": "A native modal confirmation that records only the user's local decision."},
+{"slug": "glint-clear-input", "tag": "glint-clear-input", "title": "Clear Input", "description": "A genuine editable field; clearing its content launches a light wipe and restores focus."},
+{"slug": "glint-character-meter", "tag": "glint-character-meter", "title": "Character Meter", "description": "A native length-constrained editable field with an exact character-unit meter."},
+{"slug": "glint-textarea-grow", "tag": "glint-textarea-grow", "title": "Textarea Grow", "description": "An actual multiline editor with capped auto-sizing and length indicator."}
 ];
