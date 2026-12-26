@@ -109,4 +109,7 @@
 | Time Window | Two native time fields | Two optical gates define the real selected interval | Changing either boundary updates interval atomically |
 | Date Range | Two native date fields | A light strip marks the duration in day cells | Shortening the range retracts filled cells |
 | Duration Stepper | Native increment and decrement buttons | Optical duration cells expand or retract | Decrement restores earlier duration |
+| Month Stepper | Native previous/next month buttons | Calendar month leaf flips | Previous returns to exact earlier month |
+| Relative Day | Native radio group | Reference marker slides left or right | Reference returns to exact baseline date |
+| Bounded Counter | Native decrement and increment buttons | Light fill travels toward positive or negative side | Changing sign crosses zero and retracts prior fill |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
