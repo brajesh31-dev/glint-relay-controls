@@ -36,7 +36,10 @@
     "./glint-compass-choice": "./controls/glint-compass-choice.js",
     "./glint-choice-tokens": "./controls/glint-choice-tokens.js",
     "./glint-select-all-beam": "./controls/glint-select-all-beam.js",
-    "./glint-mixed-state-check": "./controls/glint-mixed-state-check.js"
+    "./glint-mixed-state-check": "./controls/glint-mixed-state-check.js",
+    "./glint-option-chips": "./controls/glint-option-chips.js",
+    "./glint-category-filter": "./controls/glint-category-filter.js",
+    "./glint-multi-select-counter": "./controls/glint-multi-select-counter.js"
   },
   "files": [
     "controls",
