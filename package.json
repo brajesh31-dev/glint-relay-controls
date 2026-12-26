@@ -27,7 +27,10 @@
     "./glint-reset-lens": "./controls/glint-reset-lens.js",
     "./glint-lens-radio-group": "./controls/glint-lens-radio-group.js",
     "./glint-three-way-relay": "./controls/glint-three-way-relay.js",
-    "./glint-segmented-spectrum": "./controls/glint-segmented-spectrum.js"
+    "./glint-segmented-spectrum": "./controls/glint-segmented-spectrum.js",
+    "./glint-dropdown-beam": "./controls/glint-dropdown-beam.js",
+    "./glint-color-swatch-relay": "./controls/glint-color-swatch-relay.js",
+    "./glint-star-rating-burst": "./controls/glint-star-rating-burst.js"
   },
   "files": [
     "controls",
