@@ -55,5 +55,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Clip End | npm install @brajesh31-dev/glint-clip-end |
 | Frame Stepper | npm install @brajesh31-dev/glint-frame-stepper |
 | Play/Pause Motion | npm install @brajesh31-dev/glint-play-pause-motion |
+| Loop Preference | npm install @brajesh31-dev/glint-loop-preference |
+| Playback Direction | npm install @brajesh31-dev/glint-playback-direction |
+| Timeline Zoom | npm install @brajesh31-dev/glint-timeline-zoom |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
