@@ -1,0 +1,2 @@
+# Glint Relay Controls
+Runtime module: controls/<slug>.js; tag equals slug. Catalog: catalog.js. One self-contained JS file per control, inline styles and original vector artwork; zero runtime dependencies. Native form values determine all motion. Target 145, incremental verified publishing only.
