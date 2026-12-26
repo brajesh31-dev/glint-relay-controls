@@ -41,5 +41,8 @@ export const ITEMS=[
 {"slug": "glint-quantity-stepper", "tag": "glint-quantity-stepper", "title": "Quantity Stepper", "description": "Light packets rise and fall with the actual bounded quantity."},
 {"slug": "glint-coordinate-picker", "tag": "glint-coordinate-picker", "title": "Coordinate Picker", "description": "The actual two-axis crosshair moves under pointer or native slider input."},
 {"slug": "glint-angle-dial", "tag": "glint-angle-dial", "title": "Angle Dial", "description": "A light-tipped needle follows the actual angle selection."},
-{"slug": "glint-two-value-balance", "tag": "glint-two-value-balance", "title": "Two-value Balance", "description": "A light beam tips with an actual conserved 100-point allocation."}
+{"slug": "glint-two-value-balance", "tag": "glint-two-value-balance", "title": "Two-value Balance", "description": "A light beam tips with an actual conserved 100-point allocation."},
+{"slug": "glint-volume-preference", "tag": "glint-volume-preference", "title": "Volume Preference", "description": "The speaker's optical waves appear in proportion to actual selected volume."},
+{"slug": "glint-speed-selector", "tag": "glint-speed-selector", "title": "Speed Selector", "description": "Choose a real playback rate; speed lines expand and contract with the choice."},
+{"slug": "glint-aspect-ratio-choice", "tag": "glint-aspect-ratio-choice", "title": "Aspect Ratio Choice", "description": "An illustrated framing aperture changes with the selected aspect ratio."}
 ];
