@@ -117,7 +117,10 @@
     "./glint-end-time": "./controls/glint-end-time.js",
     "./glint-time-window": "./controls/glint-time-window.js",
     "./glint-date-range": "./controls/glint-date-range.js",
-    "./glint-duration-stepper": "./controls/glint-duration-stepper.js"
+    "./glint-duration-stepper": "./controls/glint-duration-stepper.js",
+    "./glint-month-stepper": "./controls/glint-month-stepper.js",
+    "./glint-relative-day": "./controls/glint-relative-day.js",
+    "./glint-bounded-counter": "./controls/glint-bounded-counter.js"
   },
   "files": [
     "controls",
