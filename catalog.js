@@ -38,5 +38,8 @@ export const ITEMS=[
 {"slug": "glint-opacity-shutter", "tag": "glint-opacity-shutter", "title": "Opacity Shutter", "description": "A real cel overlay changes transparency over a checkerboard at the selected opacity."},
 {"slug": "glint-contrast-slider", "tag": "glint-contrast-slider", "title": "Contrast Slider", "description": "A real grayscale foreground changes against white with a computed WCAG contrast ratio."},
 {"slug": "glint-zoom-lens", "tag": "glint-zoom-lens", "title": "Zoom Lens", "description": "An original cel glint enlarges within an optical lens at the true magnification."},
-{"slug": "glint-quantity-stepper", "tag": "glint-quantity-stepper", "title": "Quantity Stepper", "description": "Light packets rise and fall with the actual bounded quantity."}
+{"slug": "glint-quantity-stepper", "tag": "glint-quantity-stepper", "title": "Quantity Stepper", "description": "Light packets rise and fall with the actual bounded quantity."},
+{"slug": "glint-coordinate-picker", "tag": "glint-coordinate-picker", "title": "Coordinate Picker", "description": "The actual two-axis crosshair moves under pointer or native slider input."},
+{"slug": "glint-angle-dial", "tag": "glint-angle-dial", "title": "Angle Dial", "description": "A light-tipped needle follows the actual angle selection."},
+{"slug": "glint-two-value-balance", "tag": "glint-two-value-balance", "title": "Two-value Balance", "description": "A light beam tips with an actual conserved 100-point allocation."}
 ];
