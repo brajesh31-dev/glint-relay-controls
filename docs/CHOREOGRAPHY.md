@@ -28,4 +28,7 @@
 | Choice Tokens | Native pressed buttons | individual sigils rotate and brighten | each deselects independently |
 | Select All Beam | Native mixed master checkbox | beam follows real selected count | clear reverses |
 | Mixed-state Check | Three-state checkbox | light strokes form a complete check | partial and empty states |
+| Option Chips | Native checkboxes | Individual glow points | Deselection retracts each point |
+| Category Filter | Native pressed buttons | Visible filtered rows slide in | All restores the full list |
+| Multi-select Counter | Native checkboxes | Count cells fill | Deselect frees one slot |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
