@@ -102,7 +102,10 @@
     "./glint-copy-text": "./controls/glint-copy-text.js",
     "./glint-file-picker": "./controls/glint-file-picker.js",
     "./glint-file-drop-target": "./controls/glint-file-drop-target.js",
-    "./glint-file-type-filter": "./controls/glint-file-type-filter.js"
+    "./glint-file-type-filter": "./controls/glint-file-type-filter.js",
+    "./glint-filename-edit": "./controls/glint-filename-edit.js",
+    "./glint-local-json-export": "./controls/glint-local-json-export.js",
+    "./glint-local-csv-export": "./controls/glint-local-csv-export.js"
   },
   "files": [
     "controls",
