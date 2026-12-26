@@ -40,4 +40,7 @@
 | Contrast Slider | Native range | Actual text contrast changes | Exact ratio follows shade |
 | Zoom Lens | Native range | Magnified cel art | Zoom out scales down |
 | Quantity Stepper | Native buttons | Filled packets rise | Decrement retracts packet |
+| Coordinate Picker | Two native ranges plus pointer pad | Optical crosshair moves both axes | Full coordinate reversal |
+| Angle Dial | Native stepped range | Rotating illuminated pointer | Needle reverses with value |
+| Two-value Balance | Native range | Balance beam tilts | The complementary value always sums to 100 |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
