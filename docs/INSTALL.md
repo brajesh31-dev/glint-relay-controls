@@ -145,5 +145,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Alignment Choice | npm install @brajesh31-dev/glint-alignment-choice |
 | Border Radius | npm install @brajesh31-dev/glint-border-radius |
 | Text Size | npm install @brajesh31-dev/glint-text-size |
+| Line Spacing | npm install @brajesh31-dev/glint-line-spacing |
+| Motion Strength | npm install @brajesh31-dev/glint-motion-strength |
+| Theme Preference | npm install @brajesh31-dev/glint-theme-preference |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
