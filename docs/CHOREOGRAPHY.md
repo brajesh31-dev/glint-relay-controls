@@ -31,4 +31,7 @@
 | Option Chips | Native checkboxes | Individual glow points | Deselection retracts each point |
 | Category Filter | Native pressed buttons | Visible filtered rows slide in | All restores the full list |
 | Multi-select Counter | Native checkboxes | Count cells fill | Deselect frees one slot |
+| Step Interval | Native stepped range | Moving carrier with light tick cells | Keyboard/drag moves backward |
+| Paired Bound Range | Two native ranges | Beam extends between endpoints | Preserves minimum interval |
+| Hue Prism | Native hue range | Prism light changes with hue | Hue changes continuously |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
