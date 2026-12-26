@@ -111,7 +111,10 @@
     "./glint-file-size-meter": "./controls/glint-file-size-meter.js",
     "./glint-selected-file-remove": "./controls/glint-selected-file-remove.js",
     "./glint-countdown": "./controls/glint-countdown.js",
-    "./glint-stopwatch": "./controls/glint-stopwatch.js"
+    "./glint-stopwatch": "./controls/glint-stopwatch.js",
+    "./glint-interval-timer": "./controls/glint-interval-timer.js",
+    "./glint-start-time": "./controls/glint-start-time.js",
+    "./glint-end-time": "./controls/glint-end-time.js"
   },
   "files": [
     "controls",
