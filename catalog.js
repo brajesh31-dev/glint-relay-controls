@@ -125,5 +125,8 @@ export const ITEMS=[
 {"slug": "glint-skeleton-preference", "tag": "glint-skeleton-preference", "title": "Skeleton Preference", "description": "Switch a real local preview between content and skeleton state; no fake fetch."},
 {"slug": "glint-retry-availability-control", "tag": "glint-retry-availability-control", "title": "Retry Availability Control", "description": "A genuine local retry-event button with a monotonic three-second cooldown, no network request."},
 {"slug": "glint-validation-message", "tag": "glint-validation-message", "title": "Validation Message", "description": "Actual required identifier validation, with precise native form validity and readable feedback."},
-{"slug": "glint-local-confirm", "tag": "glint-local-confirm", "title": "Local Confirm", "description": "A real inline review, confirm and cancel state machine without external action."}
+{"slug": "glint-local-confirm", "tag": "glint-local-confirm", "title": "Local Confirm", "description": "A real inline review, confirm and cancel state machine without external action."},
+{"slug": "glint-undo-local-change", "tag": "glint-undo-local-change", "title": "Undo Local Change", "description": "Actual LIFO change history for a local bounded integer, with exact undo."},
+{"slug": "glint-confirmed-snapshot", "tag": "glint-confirmed-snapshot", "title": "Confirmed Snapshot", "description": "Confirm a real reviewed choice without later draft changes mutating the snapshot."},
+{"slug": "glint-draft-save", "tag": "glint-draft-save", "title": "Draft Save", "description": "Explicit local-storage save, with no automatic persistence and truthful unavailable state."}
 ];
