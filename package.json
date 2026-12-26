@@ -90,7 +90,10 @@
     "./glint-textarea-grow": "./controls/glint-textarea-grow.js",
     "./glint-live-filter": "./controls/glint-live-filter.js",
     "./glint-tag-entry": "./controls/glint-tag-entry.js",
-    "./glint-label-commit": "./controls/glint-label-commit.js"
+    "./glint-label-commit": "./controls/glint-label-commit.js",
+    "./glint-number-commit": "./controls/glint-number-commit.js",
+    "./glint-password-iris": "./controls/glint-password-iris.js",
+    "./glint-email-validity": "./controls/glint-email-validity.js"
   },
   "files": [
     "controls",
