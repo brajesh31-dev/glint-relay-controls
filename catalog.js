@@ -83,5 +83,8 @@ export const ITEMS=[
 {"slug": "glint-label-commit", "tag": "glint-label-commit", "title": "Label Commit", "description": "Keep a draft separate from the committed label; Apply and Discard have different effects."},
 {"slug": "glint-number-commit", "tag": "glint-number-commit", "title": "Number Commit", "description": "Commit only a valid integer between 0 and 100; the draft never changes the saved value until Apply."},
 {"slug": "glint-password-iris", "tag": "glint-password-iris", "title": "Password Iris", "description": "A real local password field with a reversible native visibility button."},
-{"slug": "glint-email-validity", "tag": "glint-email-validity", "title": "Email Validity", "description": "Native syntax validation with valid/invalid state and clear label; no external verification."}
+{"slug": "glint-email-validity", "tag": "glint-email-validity", "title": "Email Validity", "description": "Native syntax validation with valid/invalid state and clear label; no external verification."},
+{"slug": "glint-code-entry", "tag": "glint-code-entry", "title": "Code Entry", "description": "One real six-digit numeric input with a six-cell visual representation; no code is sent anywhere."},
+{"slug": "glint-date-selection", "tag": "glint-date-selection", "title": "Date Selection", "description": "Native ISO date input and illustrated calendar date, with a fixed example-year range."},
+{"slug": "glint-time-selection", "tag": "glint-time-selection", "title": "Time Selection", "description": "Set a real local time; analog clock hands reflect the exact minute."}
 ];
