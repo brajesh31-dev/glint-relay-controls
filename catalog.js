@@ -77,5 +77,8 @@ export const ITEMS=[
 {"slug": "glint-modal-review", "tag": "glint-modal-review", "title": "Modal Review", "description": "A native modal confirmation that records only the user's local decision."},
 {"slug": "glint-clear-input", "tag": "glint-clear-input", "title": "Clear Input", "description": "A genuine editable field; clearing its content launches a light wipe and restores focus."},
 {"slug": "glint-character-meter", "tag": "glint-character-meter", "title": "Character Meter", "description": "A native length-constrained editable field with an exact character-unit meter."},
-{"slug": "glint-textarea-grow", "tag": "glint-textarea-grow", "title": "Textarea Grow", "description": "An actual multiline editor with capped auto-sizing and length indicator."}
+{"slug": "glint-textarea-grow", "tag": "glint-textarea-grow", "title": "Textarea Grow", "description": "An actual multiline editor with capped auto-sizing and length indicator."},
+{"slug": "glint-live-filter", "tag": "glint-live-filter", "title": "Live Filter", "description": "A genuine case-insensitive live filter with matching local results and empty state."},
+{"slug": "glint-tag-entry", "tag": "glint-tag-entry", "title": "Tag Entry", "description": "Add and remove real tags with duplicate rejection and an exact serialized form payload."},
+{"slug": "glint-label-commit", "tag": "glint-label-commit", "title": "Label Commit", "description": "Keep a draft separate from the committed label; Apply and Discard have different effects."}
 ];
