@@ -108,7 +108,10 @@
     "./glint-local-csv-export": "./controls/glint-local-csv-export.js",
     "./glint-import-text": "./controls/glint-import-text.js",
     "./glint-copy-structured-field": "./controls/glint-copy-structured-field.js",
-    "./glint-file-size-meter": "./controls/glint-file-size-meter.js"
+    "./glint-file-size-meter": "./controls/glint-file-size-meter.js",
+    "./glint-selected-file-remove": "./controls/glint-selected-file-remove.js",
+    "./glint-countdown": "./controls/glint-countdown.js",
+    "./glint-stopwatch": "./controls/glint-stopwatch.js"
   },
   "files": [
     "controls",
