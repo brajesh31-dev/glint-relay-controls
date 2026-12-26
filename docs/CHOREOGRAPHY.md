@@ -112,4 +112,7 @@
 | Month Stepper | Native previous/next month buttons | Calendar month leaf flips | Previous returns to exact earlier month |
 | Relative Day | Native radio group | Reference marker slides left or right | Reference returns to exact baseline date |
 | Bounded Counter | Native decrement and increment buttons | Light fill travels toward positive or negative side | Changing sign crosses zero and retracts prior fill |
+| Increment Rate | Native rate radios and test stepper | The sample optical readout reacts to actual chosen step | Subtract applies the same step in reverse |
+| Capacity Meter | Native occupancy range | Independent slots illuminate as occupancy grows | Lower occupancy returns slots to free |
+| Remaining Allocation | Native allocate/return buttons | Tokens move into the allocated lane | Returning tokens restores exact remaining budget |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
