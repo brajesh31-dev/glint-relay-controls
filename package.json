@@ -48,7 +48,10 @@
     "./glint-opacity-shutter": "./controls/glint-opacity-shutter.js",
     "./glint-contrast-slider": "./controls/glint-contrast-slider.js",
     "./glint-zoom-lens": "./controls/glint-zoom-lens.js",
-    "./glint-quantity-stepper": "./controls/glint-quantity-stepper.js"
+    "./glint-quantity-stepper": "./controls/glint-quantity-stepper.js",
+    "./glint-coordinate-picker": "./controls/glint-coordinate-picker.js",
+    "./glint-angle-dial": "./controls/glint-angle-dial.js",
+    "./glint-two-value-balance": "./controls/glint-two-value-balance.js"
   },
   "files": [
     "controls",
