@@ -94,4 +94,7 @@
 | File Picker | Native file input and clear button | Selected sheet lifts out of an illustrated optical tray | Clear removes the actual selected file |
 | File Drop Target | Native file picker and actual drag/drop | Optical gate opens and receives the selected packet | Remove clears file and closes gate |
 | File Type Filter | Native select | Matching file glyphs brighten, others recede | All-files choice restores each glyph |
+| Filename Edit | Native text and apply button | The committed file glyph stamps into place | Escape discards draft |
+| Local JSON Export | Native download button | An optical packet drops into the download tray | Reset restores ready state without claiming completed download |
+| Local CSV Export | Native download button | Optical row scan accompanies actual download request | Reset restores ready state |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
