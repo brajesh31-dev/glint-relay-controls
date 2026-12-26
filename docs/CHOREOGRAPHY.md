@@ -79,4 +79,7 @@
 | Clear Input | Native text box and clear button | Optical wipe traverses the cleared field | Re-entering content enables clear again |
 | Character Meter | Native maxlength text box | Meter follows actual input length | Deleting text retracts the light fill |
 | Textarea Grow | Native textarea | Editor and edge indicator adapt to text | Deleting content restores compact height |
+| Live Filter | Native search box | Matching compact tags appear as query changes | Clearing query restores all entries |
+| Tag Entry | Native text entry and add/remove buttons | A newly added tag snaps into the optical tray | Remove restores capacity |
+| Label Commit | Native editable field and buttons | Committed label flashes only on actual apply | Discard restores the committed string without mutation |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
