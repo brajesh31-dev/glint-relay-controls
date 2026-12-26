@@ -65,7 +65,7 @@ A cool-white, light-based cel-animation collection: pressure arcs, moving prisma
 54. Timeline Zoom
 55. Subtitle Preference
 56. Image Fit Choice
-57. Contrast Preview
+57. Caption Position
 58. Color Layer Reveal
 59. Pan Position
 60. Focus Distance
