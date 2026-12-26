@@ -73,5 +73,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Page Flip | npm install @brajesh31-dev/glint-page-flip |
 | Carousel Rail | npm install @brajesh31-dev/glint-carousel-rail |
 | Breadcrumb Ray | npm install @brajesh31-dev/glint-breadcrumb-ray |
+| Jump to Top | npm install @brajesh31-dev/glint-jump-to-top |
+| Step Progress | npm install @brajesh31-dev/glint-step-progress |
+| Tab Cut | npm install @brajesh31-dev/glint-tab-cut |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
