@@ -128,5 +128,8 @@ export const ITEMS=[
 {"slug": "glint-local-confirm", "tag": "glint-local-confirm", "title": "Local Confirm", "description": "A real inline review, confirm and cancel state machine without external action."},
 {"slug": "glint-undo-local-change", "tag": "glint-undo-local-change", "title": "Undo Local Change", "description": "Actual LIFO change history for a local bounded integer, with exact undo."},
 {"slug": "glint-confirmed-snapshot", "tag": "glint-confirmed-snapshot", "title": "Confirmed Snapshot", "description": "Confirm a real reviewed choice without later draft changes mutating the snapshot."},
-{"slug": "glint-draft-save", "tag": "glint-draft-save", "title": "Draft Save", "description": "Explicit local-storage save, with no automatic persistence and truthful unavailable state."}
+{"slug": "glint-draft-save", "tag": "glint-draft-save", "title": "Draft Save", "description": "Explicit local-storage save, with no automatic persistence and truthful unavailable state."},
+{"slug": "glint-draft-discard", "tag": "glint-draft-discard", "title": "Draft Discard", "description": "Restore a real edited draft to its original snapshot only on explicit discard."},
+{"slug": "glint-sort-direction", "tag": "glint-sort-direction", "title": "Sort Direction", "description": "Native sort toggle with an actual ascending/descending local dataset."},
+{"slug": "glint-stable-table-sort", "tag": "glint-stable-table-sort", "title": "Stable Table Sort", "description": "A true stable score sort preserving equal-key source order."}
 ];
