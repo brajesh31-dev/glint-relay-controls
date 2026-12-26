@@ -67,4 +67,7 @@
 | Local Menu | Menu button and roving action focus | Three menu dots break apart and reveal the action tray | Escape or selection closes the same menu |
 | Context Popover | Native button and popover | A small optical card expands into context | Card folds back when dismissed |
 | Focus Tooltip | Native help button | The help badge rotates and a compact tip unfolds | Escape or blur closes the tip |
+| Page Flip | Native previous and next buttons | Physical two-sided 3D flip | Previous rotates back to the original leaf |
+| Carousel Rail | Native buttons and pointer swipe | The complete optical slide rail tracks selection | Previous restores previous slide and accessible state |
+| Breadcrumb Ray | Native navigation buttons | A light marker tracks the active crumb | Earlier selection moves the marker back |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
