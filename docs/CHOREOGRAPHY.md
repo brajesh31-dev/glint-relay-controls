@@ -70,4 +70,7 @@
 | Page Flip | Native previous and next buttons | Physical two-sided 3D flip | Previous rotates back to the original leaf |
 | Carousel Rail | Native buttons and pointer swipe | The complete optical slide rail tracks selection | Previous restores previous slide and accessible state |
 | Breadcrumb Ray | Native navigation buttons | A light marker tracks the active crumb | Earlier selection moves the marker back |
+| Jump to Top | Native button | Light arrow launches as the viewport reaches top | Scrolling down enables jump again |
+| Step Progress | Native step buttons | A light line advances and retracts | Earlier selection retracts line |
+| Tab Cut | Native tab buttons | A light cut moves to the selected panel | Earlier tab restores its panel |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
