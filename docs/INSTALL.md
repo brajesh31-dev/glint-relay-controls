@@ -130,5 +130,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Retry Availability Control | npm install @brajesh31-dev/glint-retry-availability-control |
 | Validation Message | npm install @brajesh31-dev/glint-validation-message |
 | Local Confirm | npm install @brajesh31-dev/glint-local-confirm |
+| Undo Local Change | npm install @brajesh31-dev/glint-undo-local-change |
+| Confirmed Snapshot | npm install @brajesh31-dev/glint-confirmed-snapshot |
+| Draft Save | npm install @brajesh31-dev/glint-draft-save |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
