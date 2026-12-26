@@ -133,4 +133,7 @@
 | Draft Discard | Native textarea and discard button | Optical rewind symbol reacts to actual discard | New edits enable discard again |
 | Sort Direction | Native toggle button | Sort arrow reverses and numerical order updates | Opposite choice restores actual ascending order |
 | Stable Table Sort | Native column sort button | Rows settle into actual sorted order | Opposite sort retains equal-key order |
+| Sortable List | Native move buttons and HTML drag | Rows shift into genuine order | Opposite move restores original positions |
+| Sortable Tokens | Native token and move buttons | Selected token raises and reorders | Opposite move restores exact order |
+| Selected Tray | Native checkboxes and remove buttons | Selected chips drop into tray | Removing chip also unchecks the exact input |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
