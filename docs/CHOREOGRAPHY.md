@@ -64,4 +64,7 @@
 | Accordion Iris | Native disclosure buttons | Iris opens and panel expands | The same panel closes; other panels remain inert |
 | Disclosure Lens | Native button with aria-expanded | Lens enlarges and opens the content region | Lens and content fold back |
 | Edge Drawer | Native button and dialog | A side-lit panel slides in | Escape or Close restores trigger focus |
+| Local Menu | Menu button and roving action focus | Three menu dots break apart and reveal the action tray | Escape or selection closes the same menu |
+| Context Popover | Native button and popover | A small optical card expands into context | Card folds back when dismissed |
+| Focus Tooltip | Native help button | The help badge rotates and a compact tip unfolds | Escape or blur closes the tip |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
