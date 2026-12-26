@@ -58,4 +58,7 @@
 | Subtitle Preference | Native checkbox | Caption slides into frame | Caption exits when preference is disabled |
 | Image Fit Choice | Native radio group | Preview reframes to selected fit mode | Original fit restores exact aspect behavior |
 | Caption Position | Native radio group | Caption tracks the selected vertical anchor | Earlier anchor restored precisely |
+| Color Layer Reveal | Native checkbox | Color layer wipes across the ink drawing | The entire color layer retracts |
+| Pan Position | Native bipolar range | Scenery tracks the camera pan | Returning center restores original framing |
+| Focus Distance | Native discrete range | Blur migrates between three depth planes | Previous plane returns to sharp focus |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
