@@ -147,7 +147,10 @@
     "./glint-selected-tray": "./controls/glint-selected-tray.js",
     "./glint-filter-reset": "./controls/glint-filter-reset.js",
     "./glint-keyboard-shortcut-recorder": "./controls/glint-keyboard-shortcut-recorder.js",
-    "./glint-layout-density": "./controls/glint-layout-density.js"
+    "./glint-layout-density": "./controls/glint-layout-density.js",
+    "./glint-alignment-choice": "./controls/glint-alignment-choice.js",
+    "./glint-border-radius": "./controls/glint-border-radius.js",
+    "./glint-text-size": "./controls/glint-text-size.js"
   },
   "files": [
     "controls",
