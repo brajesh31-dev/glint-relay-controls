@@ -105,7 +105,10 @@
     "./glint-file-type-filter": "./controls/glint-file-type-filter.js",
     "./glint-filename-edit": "./controls/glint-filename-edit.js",
     "./glint-local-json-export": "./controls/glint-local-json-export.js",
-    "./glint-local-csv-export": "./controls/glint-local-csv-export.js"
+    "./glint-local-csv-export": "./controls/glint-local-csv-export.js",
+    "./glint-import-text": "./controls/glint-import-text.js",
+    "./glint-copy-structured-field": "./controls/glint-copy-structured-field.js",
+    "./glint-file-size-meter": "./controls/glint-file-size-meter.js"
   },
   "files": [
     "controls",
