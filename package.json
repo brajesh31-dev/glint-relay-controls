@@ -18,7 +18,10 @@
     "./glint-double-pulse-action": "./controls/glint-double-pulse-action.js",
     "./glint-lens-press-toggle": "./controls/glint-lens-press-toggle.js",
     "./glint-spark-favorite": "./controls/glint-spark-favorite.js",
-    "./glint-orbit-bookmark": "./controls/glint-orbit-bookmark.js"
+    "./glint-orbit-bookmark": "./controls/glint-orbit-bookmark.js",
+    "./glint-mute-preference": "./controls/glint-mute-preference.js",
+    "./glint-visibility-iris": "./controls/glint-visibility-iris.js",
+    "./glint-lock-preference": "./controls/glint-lock-preference.js"
   },
   "files": [
     "controls",
