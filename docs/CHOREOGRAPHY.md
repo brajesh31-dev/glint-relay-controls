@@ -91,4 +91,7 @@
 | Search Query | Native search field and submit button | An optical arrow launches at submission | Editing does not alter the committed query until submitted |
 | Text Case | Native text and radio inputs | Output is revealed by a light cut | Original restores the exact source string |
 | Copy Text | Native text and copy button | Second optical copy sheet shifts only after success | Editing resets the acknowledgement |
+| File Picker | Native file input and clear button | Selected sheet lifts out of an illustrated optical tray | Clear removes the actual selected file |
+| File Drop Target | Native file picker and actual drag/drop | Optical gate opens and receives the selected packet | Remove clears file and closes gate |
+| File Type Filter | Native select | Matching file glyphs brighten, others recede | All-files choice restores each glyph |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
