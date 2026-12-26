@@ -47,5 +47,8 @@ export const ITEMS=[
 {"slug": "glint-aspect-ratio-choice", "tag": "glint-aspect-ratio-choice", "title": "Aspect Ratio Choice", "description": "An illustrated framing aperture changes with the selected aspect ratio."},
 {"slug": "glint-prism-split-compare", "tag": "glint-prism-split-compare", "title": "Prism Split Compare", "description": "A true sliding before-and-after mask reveals two color grades of the same original vector artwork."},
 {"slug": "glint-frame-scrubber", "tag": "glint-frame-scrubber", "title": "Frame Scrubber", "description": "Scrub through twelve actual cel poses of a ball arcing across a stage."},
-{"slug": "glint-clip-start", "tag": "glint-clip-start", "title": "Clip Start", "description": "Set a real start timestamp while the left editing blade trims a filmstrip."}
+{"slug": "glint-clip-start", "tag": "glint-clip-start", "title": "Clip Start", "description": "Set a real start timestamp while the left editing blade trims a filmstrip."},
+{"slug": "glint-clip-end", "tag": "glint-clip-end", "title": "Clip End", "description": "A true ending timestamp trims the right side of an illustrated waveform."},
+{"slug": "glint-frame-stepper", "tag": "glint-frame-stepper", "title": "Frame Stepper", "description": "Advance or reverse an exact frame number with a rotating exposure iris."},
+{"slug": "glint-play-pause-motion", "tag": "glint-play-pause-motion", "title": "Play/Pause Motion", "description": "A real pausable looping optical pulse, silent and idle until chosen."}
 ];
