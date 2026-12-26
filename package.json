@@ -15,7 +15,10 @@
     "./glint-prism-seek": "./controls/glint-prism-seek.js",
     "./glint-crescent-action-button": "./controls/glint-crescent-action-button.js",
     "./glint-charge-hold-button": "./controls/glint-charge-hold-button.js",
-    "./glint-double-pulse-action": "./controls/glint-double-pulse-action.js"
+    "./glint-double-pulse-action": "./controls/glint-double-pulse-action.js",
+    "./glint-lens-press-toggle": "./controls/glint-lens-press-toggle.js",
+    "./glint-spark-favorite": "./controls/glint-spark-favorite.js",
+    "./glint-orbit-bookmark": "./controls/glint-orbit-bookmark.js"
   },
   "files": [
     "controls",
