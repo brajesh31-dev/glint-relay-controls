@@ -60,7 +60,10 @@
     "./glint-clip-start": "./controls/glint-clip-start.js",
     "./glint-clip-end": "./controls/glint-clip-end.js",
     "./glint-frame-stepper": "./controls/glint-frame-stepper.js",
-    "./glint-play-pause-motion": "./controls/glint-play-pause-motion.js"
+    "./glint-play-pause-motion": "./controls/glint-play-pause-motion.js",
+    "./glint-loop-preference": "./controls/glint-loop-preference.js",
+    "./glint-playback-direction": "./controls/glint-playback-direction.js",
+    "./glint-timeline-zoom": "./controls/glint-timeline-zoom.js"
   },
   "files": [
     "controls",
