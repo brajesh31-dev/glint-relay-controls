@@ -93,7 +93,10 @@
     "./glint-label-commit": "./controls/glint-label-commit.js",
     "./glint-number-commit": "./controls/glint-number-commit.js",
     "./glint-password-iris": "./controls/glint-password-iris.js",
-    "./glint-email-validity": "./controls/glint-email-validity.js"
+    "./glint-email-validity": "./controls/glint-email-validity.js",
+    "./glint-code-entry": "./controls/glint-code-entry.js",
+    "./glint-date-selection": "./controls/glint-date-selection.js",
+    "./glint-time-selection": "./controls/glint-time-selection.js"
   },
   "files": [
     "controls",
