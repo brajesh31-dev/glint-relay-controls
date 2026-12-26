@@ -61,5 +61,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Subtitle Preference | npm install @brajesh31-dev/glint-subtitle-preference |
 | Image Fit Choice | npm install @brajesh31-dev/glint-image-fit-choice |
 | Caption Position | npm install @brajesh31-dev/glint-caption-position |
+| Color Layer Reveal | npm install @brajesh31-dev/glint-color-layer-reveal |
+| Pan Position | npm install @brajesh31-dev/glint-pan-position |
+| Focus Distance | npm install @brajesh31-dev/glint-focus-distance |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
