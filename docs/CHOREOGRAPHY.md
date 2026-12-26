@@ -22,4 +22,7 @@
 | Dropdown Beam | Disclosure and choice buttons | arrow pivots and beam unfolds | Escape closes |
 | Color Swatch Relay | Native color radios | traveling matching light ring | reverse chooses prior color |
 | Star Rating Burst | Native rating radios | yellow stars fill and burst tracks rating | lower rating reverses |
+| Fractional Rating | Native half-step range | fractionally filled stars and ray | rating decreases exactly |
+| Grid Position | Native 3×3 radio grid | glint traverses both axes | restores prior anchor |
+| Compass Choice | Native four-direction radios | needle pivots to actual direction | reverse selects prior direction |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
