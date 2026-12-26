@@ -44,5 +44,8 @@ export const ITEMS=[
 {"slug": "glint-two-value-balance", "tag": "glint-two-value-balance", "title": "Two-value Balance", "description": "A light beam tips with an actual conserved 100-point allocation."},
 {"slug": "glint-volume-preference", "tag": "glint-volume-preference", "title": "Volume Preference", "description": "The speaker's optical waves appear in proportion to actual selected volume."},
 {"slug": "glint-speed-selector", "tag": "glint-speed-selector", "title": "Speed Selector", "description": "Choose a real playback rate; speed lines expand and contract with the choice."},
-{"slug": "glint-aspect-ratio-choice", "tag": "glint-aspect-ratio-choice", "title": "Aspect Ratio Choice", "description": "An illustrated framing aperture changes with the selected aspect ratio."}
+{"slug": "glint-aspect-ratio-choice", "tag": "glint-aspect-ratio-choice", "title": "Aspect Ratio Choice", "description": "An illustrated framing aperture changes with the selected aspect ratio."},
+{"slug": "glint-prism-split-compare", "tag": "glint-prism-split-compare", "title": "Prism Split Compare", "description": "A true sliding before-and-after mask reveals two color grades of the same original vector artwork."},
+{"slug": "glint-frame-scrubber", "tag": "glint-frame-scrubber", "title": "Frame Scrubber", "description": "Scrub through twelve actual cel poses of a ball arcing across a stage."},
+{"slug": "glint-clip-start", "tag": "glint-clip-start", "title": "Clip Start", "description": "Set a real start timestamp while the left editing blade trims a filmstrip."}
 ];
