@@ -65,5 +65,8 @@ export const ITEMS=[
 {"slug": "glint-edge-drawer", "tag": "glint-edge-drawer", "title": "Edge Drawer", "description": "A true modal side drawer with native focus containment and Escape close."},
 {"slug": "glint-local-menu", "tag": "glint-local-menu", "title": "Local Menu", "description": "A native keyboard-capable action menu that emits the selected action without executing it."},
 {"slug": "glint-context-popover", "tag": "glint-context-popover", "title": "Context Popover", "description": "Native contextual popover with light-dismiss, Escape and explicit Close."},
-{"slug": "glint-focus-tooltip", "tag": "glint-focus-tooltip", "title": "Focus Tooltip", "description": "Reveal genuine keyboard guidance on focus, hover or explicit activation."}
+{"slug": "glint-focus-tooltip", "tag": "glint-focus-tooltip", "title": "Focus Tooltip", "description": "Reveal genuine keyboard guidance on focus, hover or explicit activation."},
+{"slug": "glint-page-flip", "tag": "glint-page-flip", "title": "Page Flip", "description": "A miniature native previous/next control flips a two-sided original optical leaf."},
+{"slug": "glint-carousel-rail", "tag": "glint-carousel-rail", "title": "Carousel Rail", "description": "A real bounded 3-slide carousel with button and swipe selection."},
+{"slug": "glint-breadcrumb-ray", "tag": "glint-breadcrumb-ray", "title": "Breadcrumb Ray", "description": "A local breadcrumb control emits path navigation events and shows its active path."}
 ];
