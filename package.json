@@ -66,7 +66,10 @@
     "./glint-timeline-zoom": "./controls/glint-timeline-zoom.js",
     "./glint-subtitle-preference": "./controls/glint-subtitle-preference.js",
     "./glint-image-fit-choice": "./controls/glint-image-fit-choice.js",
-    "./glint-caption-position": "./controls/glint-caption-position.js"
+    "./glint-caption-position": "./controls/glint-caption-position.js",
+    "./glint-color-layer-reveal": "./controls/glint-color-layer-reveal.js",
+    "./glint-pan-position": "./controls/glint-pan-position.js",
+    "./glint-focus-distance": "./controls/glint-focus-distance.js"
   },
   "files": [
     "controls",
