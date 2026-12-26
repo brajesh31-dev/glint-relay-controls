@@ -16,4 +16,7 @@
 | Rewind Action | Native button | light-arrow reverses on undo/redo | restore actual state |
 | Keyboard Motion Preference | Native switch | lightning and trails shrink | full effects restore |
 | Reset Lens | Native range and restore button | pupil scales with value | reset restores 65 |
+| Lens Radio Group | Native radios | moving optical selection ring | arrow keys move selection |
+| Three-way Relay | Three native radios | carrier travels to true mode | returns to prior mode |
+| Segmented Spectrum | Native radios | chromatic sweep travels to selected panel | reverse follows selection |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
