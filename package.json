@@ -126,7 +126,10 @@
     "./glint-remaining-allocation": "./controls/glint-remaining-allocation.js",
     "./glint-percent-ring": "./controls/glint-percent-ring.js",
     "./glint-local-toast": "./controls/glint-local-toast.js",
-    "./glint-dismiss-notice": "./controls/glint-dismiss-notice.js"
+    "./glint-dismiss-notice": "./controls/glint-dismiss-notice.js",
+    "./glint-undo-dismissal": "./controls/glint-undo-dismissal.js",
+    "./glint-status-light": "./controls/glint-status-light.js",
+    "./glint-linear-progress": "./controls/glint-linear-progress.js"
   },
   "files": [
     "controls",
