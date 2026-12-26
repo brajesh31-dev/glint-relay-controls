@@ -116,5 +116,8 @@ export const ITEMS=[
 {"slug": "glint-remaining-allocation", "tag": "glint-remaining-allocation", "title": "Remaining Allocation", "description": "Allocate or return real tokens from a ten-token finite budget."},
 {"slug": "glint-percent-ring", "tag": "glint-percent-ring", "title": "Percent Ring", "description": "A true native percentage input projected onto an optical circular stroke."},
 {"slug": "glint-local-toast", "tag": "glint-local-toast", "title": "Local Toast", "description": "Show a genuine local acknowledgement with dismiss and timed expiry, no external action."},
-{"slug": "glint-dismiss-notice", "tag": "glint-dismiss-notice", "title": "Dismiss Notice", "description": "Hide a real local informational notice and restore it using native controls."}
+{"slug": "glint-dismiss-notice", "tag": "glint-dismiss-notice", "title": "Dismiss Notice", "description": "Hide a real local informational notice and restore it using native controls."},
+{"slug": "glint-undo-dismissal", "tag": "glint-undo-dismissal", "title": "Undo Dismissal", "description": "Dismiss a local notice and restore the exact last removed item and position."},
+{"slug": "glint-status-light", "tag": "glint-status-light", "title": "Status Light", "description": "Select a real local status with corresponding light color and non-color label."},
+{"slug": "glint-linear-progress", "tag": "glint-linear-progress", "title": "Linear Progress", "description": "Actual adjustable progress value rendered with a native progress semantic."}
 ];
