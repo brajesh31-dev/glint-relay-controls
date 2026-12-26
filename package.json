@@ -78,7 +78,10 @@
     "./glint-focus-tooltip": "./controls/glint-focus-tooltip.js",
     "./glint-page-flip": "./controls/glint-page-flip.js",
     "./glint-carousel-rail": "./controls/glint-carousel-rail.js",
-    "./glint-breadcrumb-ray": "./controls/glint-breadcrumb-ray.js"
+    "./glint-breadcrumb-ray": "./controls/glint-breadcrumb-ray.js",
+    "./glint-jump-to-top": "./controls/glint-jump-to-top.js",
+    "./glint-step-progress": "./controls/glint-step-progress.js",
+    "./glint-tab-cut": "./controls/glint-tab-cut.js"
   },
   "files": [
     "controls",
