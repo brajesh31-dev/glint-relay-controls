@@ -115,5 +115,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Month Stepper | npm install @brajesh31-dev/glint-month-stepper |
 | Relative Day | npm install @brajesh31-dev/glint-relative-day |
 | Bounded Counter | npm install @brajesh31-dev/glint-bounded-counter |
+| Increment Rate | npm install @brajesh31-dev/glint-increment-rate |
+| Capacity Meter | npm install @brajesh31-dev/glint-capacity-meter |
+| Remaining Allocation | npm install @brajesh31-dev/glint-remaining-allocation |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
