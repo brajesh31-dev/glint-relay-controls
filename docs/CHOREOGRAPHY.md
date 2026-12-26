@@ -19,4 +19,7 @@
 | Lens Radio Group | Native radios | moving optical selection ring | arrow keys move selection |
 | Three-way Relay | Three native radios | carrier travels to true mode | returns to prior mode |
 | Segmented Spectrum | Native radios | chromatic sweep travels to selected panel | reverse follows selection |
+| Dropdown Beam | Disclosure and choice buttons | arrow pivots and beam unfolds | Escape closes |
+| Color Swatch Relay | Native color radios | traveling matching light ring | reverse chooses prior color |
+| Star Rating Burst | Native rating radios | yellow stars fill and burst tracks rating | lower rating reverses |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
