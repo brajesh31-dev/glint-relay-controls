@@ -22,5 +22,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Lens Radio Group | npm install @brajesh31-dev/glint-lens-radio-group |
 | Three-way Relay | npm install @brajesh31-dev/glint-three-way-relay |
 | Segmented Spectrum | npm install @brajesh31-dev/glint-segmented-spectrum |
+| Dropdown Beam | npm install @brajesh31-dev/glint-dropdown-beam |
+| Color Swatch Relay | npm install @brajesh31-dev/glint-color-swatch-relay |
+| Star Rating Burst | npm install @brajesh31-dev/glint-star-rating-burst |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
