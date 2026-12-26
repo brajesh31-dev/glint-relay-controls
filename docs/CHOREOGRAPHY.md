@@ -145,4 +145,5 @@
 | Line Spacing | Native radio group | Text lines expand and compress with chosen leading | Earlier value restores exact line spacing |
 | Motion Strength | Native strength range and preview button | Optical star moves and returns at actual selected amplitude | Zero strength produces no pulse |
 | Theme Preference | Native radio group | The optical sun becomes a crescent as colors change | Light selection restores the original preview |
+| Final Review | Native acknowledgment checkbox and confirm/reset button | Optical seal stamps only on genuine confirmation | Reset or removing acknowledgment returns pending state |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
