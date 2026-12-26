@@ -45,7 +45,10 @@
     "./glint-hue-prism": "./controls/glint-hue-prism.js",
     "./glint-saturation-beam": "./controls/glint-saturation-beam.js",
     "./glint-lightness-range": "./controls/glint-lightness-range.js",
-    "./glint-opacity-shutter": "./controls/glint-opacity-shutter.js"
+    "./glint-opacity-shutter": "./controls/glint-opacity-shutter.js",
+    "./glint-contrast-slider": "./controls/glint-contrast-slider.js",
+    "./glint-zoom-lens": "./controls/glint-zoom-lens.js",
+    "./glint-quantity-stepper": "./controls/glint-quantity-stepper.js"
   },
   "files": [
     "controls",
