@@ -8,5 +8,8 @@ export const ITEMS=[
 {"slug": "glint-double-pulse-action", "tag": "glint-double-pulse-action", "title": "Double Pulse Action", "description": "Two distinct light pulses require two real presses within 900 ms."},
 {"slug": "glint-lens-press-toggle", "tag": "glint-lens-press-toggle", "title": "Lens Press Toggle", "description": "Iris blades open around an illuminated core in response to actual pressed state."},
 {"slug": "glint-spark-favorite", "tag": "glint-spark-favorite", "title": "Spark Favorite", "description": "A restrained two-point spark accompanies the real favorite selection."},
-{"slug": "glint-orbit-bookmark", "tag": "glint-orbit-bookmark", "title": "Orbit Bookmark", "description": "An orbit dot completes half a turn as a real bookmark state settles."}
+{"slug": "glint-orbit-bookmark", "tag": "glint-orbit-bookmark", "title": "Orbit Bookmark", "description": "An orbit dot completes half a turn as a real bookmark state settles."},
+{"slug": "glint-mute-preference", "tag": "glint-mute-preference", "title": "Mute Preference", "description": "The light waves retract and a diagonal yellow beam marks actual local mute state."},
+{"slug": "glint-visibility-iris", "tag": "glint-visibility-iris", "title": "Visibility Iris", "description": "Optical eyelids open as real slotted details are disclosed, then close in reverse."},
+{"slug": "glint-lock-preference", "tag": "glint-lock-preference", "title": "Lock Preference", "description": "A shackle rotates closed with a light pulse on the actual local switch preference."}
 ];
