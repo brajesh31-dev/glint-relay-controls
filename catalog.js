@@ -14,5 +14,8 @@ export const ITEMS=[
 {"slug": "glint-lock-preference", "tag": "glint-lock-preference", "title": "Lock Preference", "description": "A shackle rotates closed with a light pulse on the actual local switch preference."},
 {"slug": "glint-rewind-action", "tag": "glint-rewind-action", "title": "Rewind Action", "description": "A light-trail arrow flips direction when local undo or redo is actually applied."},
 {"slug": "glint-keyboard-motion-preference", "tag": "glint-keyboard-motion-preference", "title": "Keyboard Motion Preference", "description": "A keyboard lightning bolt shrinks as the actual local reduced-effects preference changes."},
-{"slug": "glint-reset-lens", "tag": "glint-reset-lens", "title": "Reset Lens", "description": "A lens pupil scales with a native range and restores its actual default on command."}
+{"slug": "glint-reset-lens", "tag": "glint-reset-lens", "title": "Reset Lens", "description": "A lens pupil scales with a native range and restores its actual default on command."},
+{"slug": "glint-lens-radio-group", "tag": "glint-lens-radio-group", "title": "Lens Radio Group", "description": "An optical selection ring moves beneath the exact native radio."},
+{"slug": "glint-three-way-relay", "tag": "glint-three-way-relay", "title": "Three-way Relay", "description": "A relay carrier travels between actual low, auto and high modes."},
+{"slug": "glint-segmented-spectrum", "tag": "glint-segmented-spectrum", "title": "Segmented Spectrum", "description": "A chromatic light sweep moves between real color-treatment choices."}
 ];
