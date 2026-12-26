@@ -13,4 +13,7 @@
 | Mute Preference | Native switch | wave retracts and slash forms | sound preference restores waves |
 | Visibility Iris | Disclosure button | lids open and real slot appears | close hides content |
 | Lock Preference | Native switch | shackle rotates and pulse lands | unlock opens |
+| Rewind Action | Native button | light-arrow reverses on undo/redo | restore actual state |
+| Keyboard Motion Preference | Native switch | lightning and trails shrink | full effects restore |
+| Reset Lens | Native range and restore button | pupil scales with value | reset restores 65 |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
