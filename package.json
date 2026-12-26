@@ -84,7 +84,10 @@
     "./glint-tab-cut": "./controls/glint-tab-cut.js",
     "./glint-section-index": "./controls/glint-section-index.js",
     "./glint-search-reveal": "./controls/glint-search-reveal.js",
-    "./glint-modal-review": "./controls/glint-modal-review.js"
+    "./glint-modal-review": "./controls/glint-modal-review.js",
+    "./glint-clear-input": "./controls/glint-clear-input.js",
+    "./glint-character-meter": "./controls/glint-character-meter.js",
+    "./glint-textarea-grow": "./controls/glint-textarea-grow.js"
   },
   "files": [
     "controls",
