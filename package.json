@@ -138,7 +138,10 @@
     "./glint-local-confirm": "./controls/glint-local-confirm.js",
     "./glint-undo-local-change": "./controls/glint-undo-local-change.js",
     "./glint-confirmed-snapshot": "./controls/glint-confirmed-snapshot.js",
-    "./glint-draft-save": "./controls/glint-draft-save.js"
+    "./glint-draft-save": "./controls/glint-draft-save.js",
+    "./glint-draft-discard": "./controls/glint-draft-discard.js",
+    "./glint-sort-direction": "./controls/glint-sort-direction.js",
+    "./glint-stable-table-sort": "./controls/glint-stable-table-sort.js"
   },
   "files": [
     "controls",
