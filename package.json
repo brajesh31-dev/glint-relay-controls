@@ -54,7 +54,10 @@
     "./glint-two-value-balance": "./controls/glint-two-value-balance.js",
     "./glint-volume-preference": "./controls/glint-volume-preference.js",
     "./glint-speed-selector": "./controls/glint-speed-selector.js",
-    "./glint-aspect-ratio-choice": "./controls/glint-aspect-ratio-choice.js"
+    "./glint-aspect-ratio-choice": "./controls/glint-aspect-ratio-choice.js",
+    "./glint-prism-split-compare": "./controls/glint-prism-split-compare.js",
+    "./glint-frame-scrubber": "./controls/glint-frame-scrubber.js",
+    "./glint-clip-start": "./controls/glint-clip-start.js"
   },
   "files": [
     "controls",
