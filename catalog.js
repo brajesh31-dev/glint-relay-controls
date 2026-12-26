@@ -107,5 +107,8 @@ export const ITEMS=[
 {"slug": "glint-end-time", "tag": "glint-end-time", "title": "End Time", "description": "Choose a valid schedule end; elapsed duration after 09:00 is computed exactly."},
 {"slug": "glint-time-window", "tag": "glint-time-window", "title": "Time Window", "description": "Select a valid start/end pair with exact native time limits and minute duration."},
 {"slug": "glint-date-range", "tag": "glint-date-range", "title": "Date Range", "description": "Select an actual chronological date pair and calculate inclusive days."},
-{"slug": "glint-duration-stepper", "tag": "glint-duration-stepper", "title": "Duration Stepper", "description": "A bounded native button stepper for exact 15-minute increments up to two hours."}
+{"slug": "glint-duration-stepper", "tag": "glint-duration-stepper", "title": "Duration Stepper", "description": "A bounded native button stepper for exact 15-minute increments up to two hours."},
+{"slug": "glint-month-stepper", "tag": "glint-month-stepper", "title": "Month Stepper", "description": "Select an exact year-month with valid year rollover and hard bounds."},
+{"slug": "glint-relative-day", "tag": "glint-relative-day", "title": "Relative Day", "description": "Choose an exact day offset relative to a configurable reference date."},
+{"slug": "glint-bounded-counter", "tag": "glint-bounded-counter", "title": "Bounded Counter", "description": "A true signed counter bounded from -5 to +5, with centered visual fill."}
 ];
