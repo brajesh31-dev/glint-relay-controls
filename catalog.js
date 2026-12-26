@@ -56,5 +56,8 @@ export const ITEMS=[
 {"slug": "glint-timeline-zoom", "tag": "glint-timeline-zoom", "title": "Timeline Zoom", "description": "Adjust a real timeline scale; ruler labels express seconds per tick."},
 {"slug": "glint-subtitle-preference", "tag": "glint-subtitle-preference", "title": "Subtitle Preference", "description": "A genuine caption preference. The lower-third caption moves into the illustrated frame when enabled."},
 {"slug": "glint-image-fit-choice", "tag": "glint-image-fit-choice", "title": "Image Fit Choice", "description": "Set actual contain, cover or fill on an original portrait-format SVG preview."},
-{"slug": "glint-caption-position", "tag": "glint-caption-position", "title": "Caption Position", "description": "Choose where captions sit; the original lower-third travels to the matching anchor."}
+{"slug": "glint-caption-position", "tag": "glint-caption-position", "title": "Caption Position", "description": "Choose where captions sit; the original lower-third travels to the matching anchor."},
+{"slug": "glint-color-layer-reveal", "tag": "glint-color-layer-reveal", "title": "Color Layer Reveal", "description": "Toggle a distinct original color overlay independently of its matching ink outlines."},
+{"slug": "glint-pan-position", "tag": "glint-pan-position", "title": "Pan Position", "description": "Move a genuine horizontal panorama viewport with a native range."},
+{"slug": "glint-focus-distance", "tag": "glint-focus-distance", "title": "Focus Distance", "description": "Set real optical focus plane and change blur across three scene depths."}
 ];
