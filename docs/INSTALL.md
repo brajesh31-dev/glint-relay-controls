@@ -94,5 +94,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Search Query | npm install @brajesh31-dev/glint-search-query |
 | Text Case | npm install @brajesh31-dev/glint-text-case |
 | Copy Text | npm install @brajesh31-dev/glint-copy-text |
+| File Picker | npm install @brajesh31-dev/glint-file-picker |
+| File Drop Target | npm install @brajesh31-dev/glint-file-drop-target |
+| File Type Filter | npm install @brajesh31-dev/glint-file-type-filter |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
