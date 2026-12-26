@@ -19,5 +19,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Rewind Action | npm install @brajesh31-dev/glint-rewind-action |
 | Keyboard Motion Preference | npm install @brajesh31-dev/glint-keyboard-motion-preference |
 | Reset Lens | npm install @brajesh31-dev/glint-reset-lens |
+| Lens Radio Group | npm install @brajesh31-dev/glint-lens-radio-group |
+| Three-way Relay | npm install @brajesh31-dev/glint-three-way-relay |
+| Segmented Spectrum | npm install @brajesh31-dev/glint-segmented-spectrum |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
