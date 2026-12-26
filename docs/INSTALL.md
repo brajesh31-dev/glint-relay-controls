@@ -139,5 +139,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Sortable List | npm install @brajesh31-dev/glint-sortable-list |
 | Sortable Tokens | npm install @brajesh31-dev/glint-sortable-tokens |
 | Selected Tray | npm install @brajesh31-dev/glint-selected-tray |
+| Filter Reset | npm install @brajesh31-dev/glint-filter-reset |
+| Keyboard Shortcut Recorder | npm install @brajesh31-dev/glint-keyboard-shortcut-recorder |
+| Layout Density | npm install @brajesh31-dev/glint-layout-density |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
