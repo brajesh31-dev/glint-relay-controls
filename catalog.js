@@ -113,5 +113,8 @@ export const ITEMS=[
 {"slug": "glint-bounded-counter", "tag": "glint-bounded-counter", "title": "Bounded Counter", "description": "A true signed counter bounded from -5 to +5, with centered visual fill."},
 {"slug": "glint-increment-rate", "tag": "glint-increment-rate", "title": "Increment Rate", "description": "Choose a real numerical step and verify it against a bounded local counter."},
 {"slug": "glint-capacity-meter", "tag": "glint-capacity-meter", "title": "Capacity Meter", "description": "Set actual occupied slots and compute available capacity from a fixed twelve-slot total."},
-{"slug": "glint-remaining-allocation", "tag": "glint-remaining-allocation", "title": "Remaining Allocation", "description": "Allocate or return real tokens from a ten-token finite budget."}
+{"slug": "glint-remaining-allocation", "tag": "glint-remaining-allocation", "title": "Remaining Allocation", "description": "Allocate or return real tokens from a ten-token finite budget."},
+{"slug": "glint-percent-ring", "tag": "glint-percent-ring", "title": "Percent Ring", "description": "A true native percentage input projected onto an optical circular stroke."},
+{"slug": "glint-local-toast", "tag": "glint-local-toast", "title": "Local Toast", "description": "Show a genuine local acknowledgement with dismiss and timed expiry, no external action."},
+{"slug": "glint-dismiss-notice", "tag": "glint-dismiss-notice", "title": "Dismiss Notice", "description": "Hide a real local informational notice and restore it using native controls."}
 ];
