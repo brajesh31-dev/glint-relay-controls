@@ -76,4 +76,7 @@
 | Section Index | Native section buttons and scroll | A small optical index moves between anchors | Earlier section restores its reading position |
 | Search Reveal | Native search input and reveal button | The lens opens an editable query slot | Escape retracts the slot without deleting query |
 | Modal Review | Native dialog buttons | An optical review card scales into view | Cancel or Escape returns without confirming |
+| Clear Input | Native text box and clear button | Optical wipe traverses the cleared field | Re-entering content enables clear again |
+| Character Meter | Native maxlength text box | Meter follows actual input length | Deleting text retracts the light fill |
+| Textarea Grow | Native textarea | Editor and edge indicator adapt to text | Deleting content restores compact height |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
