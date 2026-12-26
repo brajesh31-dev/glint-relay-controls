@@ -79,5 +79,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Section Index | npm install @brajesh31-dev/glint-section-index |
 | Search Reveal | npm install @brajesh31-dev/glint-search-reveal |
 | Modal Review | npm install @brajesh31-dev/glint-modal-review |
+| Clear Input | npm install @brajesh31-dev/glint-clear-input |
+| Character Meter | npm install @brajesh31-dev/glint-character-meter |
+| Textarea Grow | npm install @brajesh31-dev/glint-textarea-grow |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
