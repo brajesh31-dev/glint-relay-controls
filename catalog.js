@@ -92,5 +92,8 @@ export const ITEMS=[
 {"slug": "glint-copy-text", "tag": "glint-copy-text", "title": "Copy Text", "description": "Actual user-initiated browser clipboard copy with explicit success or unavailable state."},
 {"slug": "glint-file-picker", "tag": "glint-file-picker", "title": "File Picker", "description": "Choose an actual local file and inspect its name and byte size, without uploading anything."},
 {"slug": "glint-file-drop-target", "tag": "glint-file-drop-target", "title": "File Drop Target", "description": "Real local drag/drop or native browse. Exposes the selected File object without network transport."},
-{"slug": "glint-file-type-filter", "tag": "glint-file-type-filter", "title": "File Type Filter", "description": "Choose a real MIME accept string and preview matching sample file types."}
+{"slug": "glint-file-type-filter", "tag": "glint-file-type-filter", "title": "File Type Filter", "description": "Choose a real MIME accept string and preview matching sample file types."},
+{"slug": "glint-filename-edit", "tag": "glint-filename-edit", "title": "Filename Edit", "description": "Edit a genuine filename basename without accessing disk; rejects invalid path characters and reserved names."},
+{"slug": "glint-local-json-export", "tag": "glint-local-json-export", "title": "Local JSON Export", "description": "Actual local Blob JSON export; the preview exactly matches downloaded bytes."},
+{"slug": "glint-local-csv-export", "tag": "glint-local-csv-export", "title": "Local CSV Export", "description": "Actual local Blob CSV export, quoted cells and formula-prefix protection."}
 ];
