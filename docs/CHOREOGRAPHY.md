@@ -43,4 +43,7 @@
 | Coordinate Picker | Two native ranges plus pointer pad | Optical crosshair moves both axes | Full coordinate reversal |
 | Angle Dial | Native stepped range | Rotating illuminated pointer | Needle reverses with value |
 | Two-value Balance | Native range | Balance beam tilts | The complementary value always sums to 100 |
+| Volume Preference | Native volume range | Three separate sound-wave strokes emerge | Wave strokes retract as level drops |
+| Speed Selector | Native radio group | Anime speed-line stretch and bolt tilt | Speed lines shrink for slower rates |
+| Aspect Ratio Choice | Native radio group | Framing mask animates to selected proportions | Aperture reverses to the previous ratio |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
