@@ -33,7 +33,10 @@
     "./glint-star-rating-burst": "./controls/glint-star-rating-burst.js",
     "./glint-fractional-rating": "./controls/glint-fractional-rating.js",
     "./glint-grid-position": "./controls/glint-grid-position.js",
-    "./glint-compass-choice": "./controls/glint-compass-choice.js"
+    "./glint-compass-choice": "./controls/glint-compass-choice.js",
+    "./glint-choice-tokens": "./controls/glint-choice-tokens.js",
+    "./glint-select-all-beam": "./controls/glint-select-all-beam.js",
+    "./glint-mixed-state-check": "./controls/glint-mixed-state-check.js"
   },
   "files": [
     "controls",
