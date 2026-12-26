@@ -140,5 +140,8 @@ export const ITEMS=[
 {"slug": "glint-layout-density", "tag": "glint-layout-density", "title": "Layout Density", "description": "Select an actual spacing density and adjust real sample row padding and gap."},
 {"slug": "glint-alignment-choice", "tag": "glint-alignment-choice", "title": "Alignment Choice", "description": "Choose real CSS text alignment, reflected in the preview and optical marker."},
 {"slug": "glint-border-radius", "tag": "glint-border-radius", "title": "Border Radius", "description": "Choose an actual pixel border radius and change the literal sample shape."},
-{"slug": "glint-text-size", "tag": "glint-text-size", "title": "Text Size", "description": "Set a real font size in pixels and see it applied to actual text."}
+{"slug": "glint-text-size", "tag": "glint-text-size", "title": "Text Size", "description": "Set a real font size in pixels and see it applied to actual text."},
+{"slug": "glint-line-spacing", "tag": "glint-line-spacing", "title": "Line Spacing", "description": "Set actual CSS line-height and see real multiline text spacing."},
+{"slug": "glint-motion-strength", "tag": "glint-motion-strength", "title": "Motion Strength", "description": "Select real preview amplitude; motion only plays on explicit activation and honors reduced motion."},
+{"slug": "glint-theme-preference", "tag": "glint-theme-preference", "title": "Theme Preference", "description": "Actual light, dark or OS preference reflected in a local preview without changing the gallery."}
 ];
