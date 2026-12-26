@@ -142,4 +142,7 @@
 | Alignment Choice | Native radio group | Alignment marker slides to the actual text anchor | Earlier choice restores alignment |
 | Border Radius | Native range | Optical tile corners morph between sharp and round | Smaller radius restores sharp corners |
 | Text Size | Native range | The optical wordmark scales to its actual font size | Lower size restores earlier dimensions |
+| Line Spacing | Native radio group | Text lines expand and compress with chosen leading | Earlier value restores exact line spacing |
+| Motion Strength | Native strength range and preview button | Optical star moves and returns at actual selected amplitude | Zero strength produces no pulse |
+| Theme Preference | Native radio group | The optical sun becomes a crescent as colors change | Light selection restores the original preview |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
