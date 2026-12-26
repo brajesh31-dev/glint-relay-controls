@@ -46,4 +46,7 @@
 | Volume Preference | Native volume range | Three separate sound-wave strokes emerge | Wave strokes retract as level drops |
 | Speed Selector | Native radio group | Anime speed-line stretch and bolt tilt | Speed lines shrink for slower rates |
 | Aspect Ratio Choice | Native radio group | Framing mask animates to selected proportions | Aperture reverses to the previous ratio |
+| Prism Split Compare | Native range | A bright optical dividing edge slides | Both original and graded extremes fully accessible |
+| Frame Scrubber | Native discrete range | Ball, trail and exposure marker seek to an exact frame | Exact earlier poses retrievable |
+| Clip Start | Native integer range | A moving blade dims the excluded prefix | Lower start restores frames |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
