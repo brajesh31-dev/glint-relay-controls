@@ -62,5 +62,8 @@ export const ITEMS=[
 {"slug": "glint-focus-distance", "tag": "glint-focus-distance", "title": "Focus Distance", "description": "Set real optical focus plane and change blur across three scene depths."},
 {"slug": "glint-accordion-iris", "tag": "glint-accordion-iris", "title": "Accordion Iris", "description": "A real mutually exclusive disclosure control; each open panel rotates its optical iris."},
 {"slug": "glint-disclosure-lens", "tag": "glint-disclosure-lens", "title": "Disclosure Lens", "description": "A single reusable disclosure of real specifications, using an enlarging magnifier."},
-{"slug": "glint-edge-drawer", "tag": "glint-edge-drawer", "title": "Edge Drawer", "description": "A true modal side drawer with native focus containment and Escape close."}
+{"slug": "glint-edge-drawer", "tag": "glint-edge-drawer", "title": "Edge Drawer", "description": "A true modal side drawer with native focus containment and Escape close."},
+{"slug": "glint-local-menu", "tag": "glint-local-menu", "title": "Local Menu", "description": "A native keyboard-capable action menu that emits the selected action without executing it."},
+{"slug": "glint-context-popover", "tag": "glint-context-popover", "title": "Context Popover", "description": "Native contextual popover with light-dismiss, Escape and explicit Close."},
+{"slug": "glint-focus-tooltip", "tag": "glint-focus-tooltip", "title": "Focus Tooltip", "description": "Reveal genuine keyboard guidance on focus, hover or explicit activation."}
 ];
