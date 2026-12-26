@@ -75,7 +75,10 @@
     "./glint-edge-drawer": "./controls/glint-edge-drawer.js",
     "./glint-local-menu": "./controls/glint-local-menu.js",
     "./glint-context-popover": "./controls/glint-context-popover.js",
-    "./glint-focus-tooltip": "./controls/glint-focus-tooltip.js"
+    "./glint-focus-tooltip": "./controls/glint-focus-tooltip.js",
+    "./glint-page-flip": "./controls/glint-page-flip.js",
+    "./glint-carousel-rail": "./controls/glint-carousel-rail.js",
+    "./glint-breadcrumb-ray": "./controls/glint-breadcrumb-ray.js"
   },
   "files": [
     "controls",
