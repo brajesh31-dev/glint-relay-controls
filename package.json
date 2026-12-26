@@ -132,7 +132,10 @@
     "./glint-linear-progress": "./controls/glint-linear-progress.js",
     "./glint-circular-progress": "./controls/glint-circular-progress.js",
     "./glint-milestone-progress": "./controls/glint-milestone-progress.js",
-    "./glint-skeleton-preference": "./controls/glint-skeleton-preference.js"
+    "./glint-skeleton-preference": "./controls/glint-skeleton-preference.js",
+    "./glint-retry-availability-control": "./controls/glint-retry-availability-control.js",
+    "./glint-validation-message": "./controls/glint-validation-message.js",
+    "./glint-local-confirm": "./controls/glint-local-confirm.js"
   },
   "files": [
     "controls",
