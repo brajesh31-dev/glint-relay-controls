@@ -110,5 +110,8 @@ export const ITEMS=[
 {"slug": "glint-duration-stepper", "tag": "glint-duration-stepper", "title": "Duration Stepper", "description": "A bounded native button stepper for exact 15-minute increments up to two hours."},
 {"slug": "glint-month-stepper", "tag": "glint-month-stepper", "title": "Month Stepper", "description": "Select an exact year-month with valid year rollover and hard bounds."},
 {"slug": "glint-relative-day", "tag": "glint-relative-day", "title": "Relative Day", "description": "Choose an exact day offset relative to a configurable reference date."},
-{"slug": "glint-bounded-counter", "tag": "glint-bounded-counter", "title": "Bounded Counter", "description": "A true signed counter bounded from -5 to +5, with centered visual fill."}
+{"slug": "glint-bounded-counter", "tag": "glint-bounded-counter", "title": "Bounded Counter", "description": "A true signed counter bounded from -5 to +5, with centered visual fill."},
+{"slug": "glint-increment-rate", "tag": "glint-increment-rate", "title": "Increment Rate", "description": "Choose a real numerical step and verify it against a bounded local counter."},
+{"slug": "glint-capacity-meter", "tag": "glint-capacity-meter", "title": "Capacity Meter", "description": "Set actual occupied slots and compute available capacity from a fixed twelve-slot total."},
+{"slug": "glint-remaining-allocation", "tag": "glint-remaining-allocation", "title": "Remaining Allocation", "description": "Allocate or return real tokens from a ten-token finite budget."}
 ];
