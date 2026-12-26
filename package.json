@@ -51,7 +51,10 @@
     "./glint-quantity-stepper": "./controls/glint-quantity-stepper.js",
     "./glint-coordinate-picker": "./controls/glint-coordinate-picker.js",
     "./glint-angle-dial": "./controls/glint-angle-dial.js",
-    "./glint-two-value-balance": "./controls/glint-two-value-balance.js"
+    "./glint-two-value-balance": "./controls/glint-two-value-balance.js",
+    "./glint-volume-preference": "./controls/glint-volume-preference.js",
+    "./glint-speed-selector": "./controls/glint-speed-selector.js",
+    "./glint-aspect-ratio-choice": "./controls/glint-aspect-ratio-choice.js"
   },
   "files": [
     "controls",
