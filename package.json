@@ -39,7 +39,10 @@
     "./glint-mixed-state-check": "./controls/glint-mixed-state-check.js",
     "./glint-option-chips": "./controls/glint-option-chips.js",
     "./glint-category-filter": "./controls/glint-category-filter.js",
-    "./glint-multi-select-counter": "./controls/glint-multi-select-counter.js"
+    "./glint-multi-select-counter": "./controls/glint-multi-select-counter.js",
+    "./glint-step-interval": "./controls/glint-step-interval.js",
+    "./glint-paired-bound-range": "./controls/glint-paired-bound-range.js",
+    "./glint-hue-prism": "./controls/glint-hue-prism.js"
   },
   "files": [
     "controls",
