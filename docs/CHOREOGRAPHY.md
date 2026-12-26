@@ -124,4 +124,7 @@
 | Circular Progress | Native complete/undo buttons | Discrete rays illuminate per completed step | Undo removes exactly one ray |
 | Milestone Progress | Native checkboxes | Progress rail and checkmarks illuminate | Unchecking returns actual count |
 | Skeleton Preference | Native checkbox | Optical skeleton light sweeps when chosen | Switching off restores content immediately |
+| Retry Availability Control | Native retry button | Optical retry icon and cooldown bar advance | Expiry restores availability |
+| Validation Message | Native text field | Validation mark transforms with syntax state | Editing changes the underlying validity |
+| Local Confirm | Native review/cancel/confirm buttons | Optical seal turns on actual state transitions | Cancel or Clear restores idle state |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
