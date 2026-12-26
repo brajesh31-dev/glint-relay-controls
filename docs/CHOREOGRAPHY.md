@@ -55,4 +55,7 @@
 | Loop Preference | Native checkbox | Loop path draws to completion | Loop opens when disabled |
 | Playback Direction | Native radio group | Direction arrow and streaks flip together | Selecting original direction reverses the effect |
 | Timeline Zoom | Native zoom in and out buttons | Optical ruler recalibrates | Zoom out restores actual time scale |
+| Subtitle Preference | Native checkbox | Caption slides into frame | Caption exits when preference is disabled |
+| Image Fit Choice | Native radio group | Preview reframes to selected fit mode | Original fit restores exact aspect behavior |
+| Caption Position | Native radio group | Caption tracks the selected vertical anchor | Earlier anchor restored precisely |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
