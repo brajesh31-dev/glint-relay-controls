@@ -52,5 +52,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Prism Split Compare | npm install @brajesh31-dev/glint-prism-split-compare |
 | Frame Scrubber | npm install @brajesh31-dev/glint-frame-scrubber |
 | Clip Start | npm install @brajesh31-dev/glint-clip-start |
+| Clip End | npm install @brajesh31-dev/glint-clip-end |
+| Frame Stepper | npm install @brajesh31-dev/glint-frame-stepper |
+| Play/Pause Motion | npm install @brajesh31-dev/glint-play-pause-motion |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
