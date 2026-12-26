@@ -86,5 +86,8 @@ export const ITEMS=[
 {"slug": "glint-email-validity", "tag": "glint-email-validity", "title": "Email Validity", "description": "Native syntax validation with valid/invalid state and clear label; no external verification."},
 {"slug": "glint-code-entry", "tag": "glint-code-entry", "title": "Code Entry", "description": "One real six-digit numeric input with a six-cell visual representation; no code is sent anywhere."},
 {"slug": "glint-date-selection", "tag": "glint-date-selection", "title": "Date Selection", "description": "Native ISO date input and illustrated calendar date, with a fixed example-year range."},
-{"slug": "glint-time-selection", "tag": "glint-time-selection", "title": "Time Selection", "description": "Set a real local time; analog clock hands reflect the exact minute."}
+{"slug": "glint-time-selection", "tag": "glint-time-selection", "title": "Time Selection", "description": "Set a real local time; analog clock hands reflect the exact minute."},
+{"slug": "glint-search-query", "tag": "glint-search-query", "title": "Search Query", "description": "Submit a real edited query, emitted as a local event without network calls."},
+{"slug": "glint-text-case", "tag": "glint-text-case", "title": "Text Case", "description": "Transform real editable text to original, lower or upper case, keeping the source unchanged."},
+{"slug": "glint-copy-text", "tag": "glint-copy-text", "title": "Copy Text", "description": "Actual user-initiated browser clipboard copy with explicit success or unavailable state."}
 ];
