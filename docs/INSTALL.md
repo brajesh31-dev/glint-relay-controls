@@ -31,5 +31,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Choice Tokens | npm install @brajesh31-dev/glint-choice-tokens |
 | Select All Beam | npm install @brajesh31-dev/glint-select-all-beam |
 | Mixed-state Check | npm install @brajesh31-dev/glint-mixed-state-check |
+| Option Chips | npm install @brajesh31-dev/glint-option-chips |
+| Category Filter | npm install @brajesh31-dev/glint-category-filter |
+| Multi-select Counter | npm install @brajesh31-dev/glint-multi-select-counter |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
