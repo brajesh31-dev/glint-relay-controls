@@ -97,4 +97,7 @@
 | Filename Edit | Native text and apply button | The committed file glyph stamps into place | Escape discards draft |
 | Local JSON Export | Native download button | An optical packet drops into the download tray | Reset restores ready state without claiming completed download |
 | Local CSV Export | Native download button | Optical row scan accompanies actual download request | Reset restores ready state |
+| Import Text | Native file reader and clear button | The actual imported text unfolds in the reading slot | Clear removes text and invalidates in-flight reads |
+| Copy Structured Field | Native select and copy button | A light underline confirms successful browser clipboard write | Another field clears acknowledgement |
+| File Size Meter | Native file picker and clear button | Meter fills proportionally to real file size | Clear restores zero-byte state |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
