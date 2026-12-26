@@ -46,5 +46,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Coordinate Picker | npm install @brajesh31-dev/glint-coordinate-picker |
 | Angle Dial | npm install @brajesh31-dev/glint-angle-dial |
 | Two-value Balance | npm install @brajesh31-dev/glint-two-value-balance |
+| Volume Preference | npm install @brajesh31-dev/glint-volume-preference |
+| Speed Selector | npm install @brajesh31-dev/glint-speed-selector |
+| Aspect Ratio Choice | npm install @brajesh31-dev/glint-aspect-ratio-choice |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
