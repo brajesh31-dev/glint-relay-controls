@@ -103,4 +103,7 @@
 | Selected File Remove | Native multiple file picker and remove buttons | Local file chips enter the tray | Removal updates exact selected-file state |
 | Countdown | Native duration select and Start/Pause/Restart buttons | Optical ring depletes with remaining time | Pause holds actual remaining time; restart refills ring |
 | Stopwatch | Native start/pause and clear buttons | Optical clock needle follows elapsed time | Pause preserves elapsed time; Clear resets the exact counter |
+| Interval Timer | Native start/pause, skip and reset buttons | Optical sweep depletes per phase and changes color on phase transition | Pause freezes time; reset restores work phase |
+| Start Time | Native half-hour time field | The opening time gate moves across the schedule | Earlier start restores duration |
+| End Time | Native half-hour time field | The closing time gate tracks schedule end | Earlier end retracts the schedule fill |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
