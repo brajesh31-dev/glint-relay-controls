@@ -118,5 +118,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Increment Rate | npm install @brajesh31-dev/glint-increment-rate |
 | Capacity Meter | npm install @brajesh31-dev/glint-capacity-meter |
 | Remaining Allocation | npm install @brajesh31-dev/glint-remaining-allocation |
+| Percent Ring | npm install @brajesh31-dev/glint-percent-ring |
+| Local Toast | npm install @brajesh31-dev/glint-local-toast |
+| Dismiss Notice | npm install @brajesh31-dev/glint-dismiss-notice |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
