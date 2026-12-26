@@ -17,5 +17,8 @@ export const ITEMS=[
 {"slug": "glint-reset-lens", "tag": "glint-reset-lens", "title": "Reset Lens", "description": "A lens pupil scales with a native range and restores its actual default on command."},
 {"slug": "glint-lens-radio-group", "tag": "glint-lens-radio-group", "title": "Lens Radio Group", "description": "An optical selection ring moves beneath the exact native radio."},
 {"slug": "glint-three-way-relay", "tag": "glint-three-way-relay", "title": "Three-way Relay", "description": "A relay carrier travels between actual low, auto and high modes."},
-{"slug": "glint-segmented-spectrum", "tag": "glint-segmented-spectrum", "title": "Segmented Spectrum", "description": "A chromatic light sweep moves between real color-treatment choices."}
+{"slug": "glint-segmented-spectrum", "tag": "glint-segmented-spectrum", "title": "Segmented Spectrum", "description": "A chromatic light sweep moves between real color-treatment choices."},
+{"slug": "glint-dropdown-beam", "tag": "glint-dropdown-beam", "title": "Dropdown Beam", "description": "The optical arrow pivots and a light beam unfolds real selection options."},
+{"slug": "glint-color-swatch-relay", "tag": "glint-color-swatch-relay", "title": "Color Swatch Relay", "description": "A light ring travels between the chosen actual color swatches."},
+{"slug": "glint-star-rating-burst", "tag": "glint-star-rating-burst", "title": "Star Rating Burst", "description": "A precise impact-burst ray tracks the true native star rating."}
 ];
