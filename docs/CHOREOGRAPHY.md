@@ -25,4 +25,7 @@
 | Fractional Rating | Native half-step range | fractionally filled stars and ray | rating decreases exactly |
 | Grid Position | Native 3×3 radio grid | glint traverses both axes | restores prior anchor |
 | Compass Choice | Native four-direction radios | needle pivots to actual direction | reverse selects prior direction |
+| Choice Tokens | Native pressed buttons | individual sigils rotate and brighten | each deselects independently |
+| Select All Beam | Native mixed master checkbox | beam follows real selected count | clear reverses |
+| Mixed-state Check | Three-state checkbox | light strokes form a complete check | partial and empty states |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
