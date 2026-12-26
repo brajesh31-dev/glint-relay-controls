@@ -123,7 +123,10 @@
     "./glint-bounded-counter": "./controls/glint-bounded-counter.js",
     "./glint-increment-rate": "./controls/glint-increment-rate.js",
     "./glint-capacity-meter": "./controls/glint-capacity-meter.js",
-    "./glint-remaining-allocation": "./controls/glint-remaining-allocation.js"
+    "./glint-remaining-allocation": "./controls/glint-remaining-allocation.js",
+    "./glint-percent-ring": "./controls/glint-percent-ring.js",
+    "./glint-local-toast": "./controls/glint-local-toast.js",
+    "./glint-dismiss-notice": "./controls/glint-dismiss-notice.js"
   },
   "files": [
     "controls",
