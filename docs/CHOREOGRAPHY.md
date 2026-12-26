@@ -118,4 +118,7 @@
 | Percent Ring | Native range | Ring stroke fills with actual percentage | Lower percentage retracts stroke |
 | Local Toast | Native trigger and dismiss buttons | A small light burst and toast unfold | Dismiss retracts the toast |
 | Dismiss Notice | Native dismiss and restore buttons | Notice slides out and collapses | Restore opens the same notice |
+| Undo Dismissal | Native dismiss and undo buttons | The exact restored notice slides back into place | Undo reinstates the actual original item |
+| Status Light | Native status select | Optical lamp changes state | Earlier status restores its light and label |
+| Linear Progress | Native progress increment/decrement buttons | A light blade advances along the progress rail | Decrease retracts the blade |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
