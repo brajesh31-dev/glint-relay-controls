@@ -141,7 +141,10 @@
     "./glint-draft-save": "./controls/glint-draft-save.js",
     "./glint-draft-discard": "./controls/glint-draft-discard.js",
     "./glint-sort-direction": "./controls/glint-sort-direction.js",
-    "./glint-stable-table-sort": "./controls/glint-stable-table-sort.js"
+    "./glint-stable-table-sort": "./controls/glint-stable-table-sort.js",
+    "./glint-sortable-list": "./controls/glint-sortable-list.js",
+    "./glint-sortable-tokens": "./controls/glint-sortable-tokens.js",
+    "./glint-selected-tray": "./controls/glint-selected-tray.js"
   },
   "files": [
     "controls",
