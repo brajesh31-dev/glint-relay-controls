@@ -135,7 +135,10 @@
     "./glint-skeleton-preference": "./controls/glint-skeleton-preference.js",
     "./glint-retry-availability-control": "./controls/glint-retry-availability-control.js",
     "./glint-validation-message": "./controls/glint-validation-message.js",
-    "./glint-local-confirm": "./controls/glint-local-confirm.js"
+    "./glint-local-confirm": "./controls/glint-local-confirm.js",
+    "./glint-undo-local-change": "./controls/glint-undo-local-change.js",
+    "./glint-confirmed-snapshot": "./controls/glint-confirmed-snapshot.js",
+    "./glint-draft-save": "./controls/glint-draft-save.js"
   },
   "files": [
     "controls",
