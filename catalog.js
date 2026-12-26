@@ -11,5 +11,8 @@ export const ITEMS=[
 {"slug": "glint-orbit-bookmark", "tag": "glint-orbit-bookmark", "title": "Orbit Bookmark", "description": "An orbit dot completes half a turn as a real bookmark state settles."},
 {"slug": "glint-mute-preference", "tag": "glint-mute-preference", "title": "Mute Preference", "description": "The light waves retract and a diagonal yellow beam marks actual local mute state."},
 {"slug": "glint-visibility-iris", "tag": "glint-visibility-iris", "title": "Visibility Iris", "description": "Optical eyelids open as real slotted details are disclosed, then close in reverse."},
-{"slug": "glint-lock-preference", "tag": "glint-lock-preference", "title": "Lock Preference", "description": "A shackle rotates closed with a light pulse on the actual local switch preference."}
+{"slug": "glint-lock-preference", "tag": "glint-lock-preference", "title": "Lock Preference", "description": "A shackle rotates closed with a light pulse on the actual local switch preference."},
+{"slug": "glint-rewind-action", "tag": "glint-rewind-action", "title": "Rewind Action", "description": "A light-trail arrow flips direction when local undo or redo is actually applied."},
+{"slug": "glint-keyboard-motion-preference", "tag": "glint-keyboard-motion-preference", "title": "Keyboard Motion Preference", "description": "A keyboard lightning bolt shrinks as the actual local reduced-effects preference changes."},
+{"slug": "glint-reset-lens", "tag": "glint-reset-lens", "title": "Reset Lens", "description": "A lens pupil scales with a native range and restores its actual default on command."}
 ];
