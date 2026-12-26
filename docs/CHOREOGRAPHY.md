@@ -73,4 +73,7 @@
 | Jump to Top | Native button | Light arrow launches as the viewport reaches top | Scrolling down enables jump again |
 | Step Progress | Native step buttons | A light line advances and retracts | Earlier selection retracts line |
 | Tab Cut | Native tab buttons | A light cut moves to the selected panel | Earlier tab restores its panel |
+| Section Index | Native section buttons and scroll | A small optical index moves between anchors | Earlier section restores its reading position |
+| Search Reveal | Native search input and reveal button | The lens opens an editable query slot | Escape retracts the slot without deleting query |
+| Modal Review | Native dialog buttons | An optical review card scales into view | Cancel or Escape returns without confirming |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
