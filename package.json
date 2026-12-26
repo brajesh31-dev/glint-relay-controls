@@ -144,7 +144,10 @@
     "./glint-stable-table-sort": "./controls/glint-stable-table-sort.js",
     "./glint-sortable-list": "./controls/glint-sortable-list.js",
     "./glint-sortable-tokens": "./controls/glint-sortable-tokens.js",
-    "./glint-selected-tray": "./controls/glint-selected-tray.js"
+    "./glint-selected-tray": "./controls/glint-selected-tray.js",
+    "./glint-filter-reset": "./controls/glint-filter-reset.js",
+    "./glint-keyboard-shortcut-recorder": "./controls/glint-keyboard-shortcut-recorder.js",
+    "./glint-layout-density": "./controls/glint-layout-density.js"
   },
   "files": [
     "controls",
