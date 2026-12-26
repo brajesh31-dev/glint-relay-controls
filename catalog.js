@@ -26,5 +26,8 @@ export const ITEMS=[
 {"slug": "glint-compass-choice", "tag": "glint-compass-choice", "title": "Compass Choice", "description": "The two-color needle pivots to an actual native direction selection."},
 {"slug": "glint-choice-tokens", "tag": "glint-choice-tokens", "title": "Choice Tokens", "description": "Each selected light sigil rotates and brightens on a real independent choice."},
 {"slug": "glint-select-all-beam", "tag": "glint-select-all-beam", "title": "Select All Beam", "description": "A light beam extends to the true selected count and supports native mixed-state selection."},
-{"slug": "glint-mixed-state-check", "tag": "glint-mixed-state-check", "title": "Mixed-state Check", "description": "Two light strokes join, retract or remain partial according to true three-state selection."}
+{"slug": "glint-mixed-state-check", "tag": "glint-mixed-state-check", "title": "Mixed-state Check", "description": "Two light strokes join, retract or remain partial according to true three-state selection."},
+{"slug": "glint-option-chips", "tag": "glint-option-chips", "title": "Option Chips", "description": "Light-layer chips gain a glowing inner point only when the actual native checkbox is selected."},
+{"slug": "glint-category-filter", "tag": "glint-category-filter", "title": "Category Filter", "description": "Actual local category selection filters the small sample list; matching shapes appear in a light sweep."},
+{"slug": "glint-multi-select-counter", "tag": "glint-multi-select-counter", "title": "Multi-select Counter", "description": "Three luminous count cells track the bounded actual selection set, disabling unavailable options."}
 ];
