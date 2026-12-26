@@ -59,5 +59,8 @@ export const ITEMS=[
 {"slug": "glint-caption-position", "tag": "glint-caption-position", "title": "Caption Position", "description": "Choose where captions sit; the original lower-third travels to the matching anchor."},
 {"slug": "glint-color-layer-reveal", "tag": "glint-color-layer-reveal", "title": "Color Layer Reveal", "description": "Toggle a distinct original color overlay independently of its matching ink outlines."},
 {"slug": "glint-pan-position", "tag": "glint-pan-position", "title": "Pan Position", "description": "Move a genuine horizontal panorama viewport with a native range."},
-{"slug": "glint-focus-distance", "tag": "glint-focus-distance", "title": "Focus Distance", "description": "Set real optical focus plane and change blur across three scene depths."}
+{"slug": "glint-focus-distance", "tag": "glint-focus-distance", "title": "Focus Distance", "description": "Set real optical focus plane and change blur across three scene depths."},
+{"slug": "glint-accordion-iris", "tag": "glint-accordion-iris", "title": "Accordion Iris", "description": "A real mutually exclusive disclosure control; each open panel rotates its optical iris."},
+{"slug": "glint-disclosure-lens", "tag": "glint-disclosure-lens", "title": "Disclosure Lens", "description": "A single reusable disclosure of real specifications, using an enlarging magnifier."},
+{"slug": "glint-edge-drawer", "tag": "glint-edge-drawer", "title": "Edge Drawer", "description": "A true modal side drawer with native focus containment and Escape close."}
 ];
