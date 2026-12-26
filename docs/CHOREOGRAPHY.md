@@ -136,4 +136,7 @@
 | Sortable List | Native move buttons and HTML drag | Rows shift into genuine order | Opposite move restores original positions |
 | Sortable Tokens | Native token and move buttons | Selected token raises and reorders | Opposite move restores exact order |
 | Selected Tray | Native checkboxes and remove buttons | Selected chips drop into tray | Removing chip also unchecks the exact input |
+| Filter Reset | Native checkboxes and reset button | Optical rewind changes only real filter state | Selection remains freely reversible |
+| Keyboard Shortcut Recorder | Native record/clear buttons and local key handling | Keycaps appear from actual recorded keys | Escape cancels recording and Clear removes value |
+| Layout Density | Native radio group | Rows compress or expand with the density setting | Earlier setting restores exact previous spacing |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
