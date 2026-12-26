@@ -82,4 +82,7 @@
 | Live Filter | Native search box | Matching compact tags appear as query changes | Clearing query restores all entries |
 | Tag Entry | Native text entry and add/remove buttons | A newly added tag snaps into the optical tray | Remove restores capacity |
 | Label Commit | Native editable field and buttons | Committed label flashes only on actual apply | Discard restores the committed string without mutation |
+| Number Commit | Native number field and commit button | Committed optical readout rolls | Escape discards draft without changing saved value |
+| Password Iris | Native password input and toggle | Optical iris separates on reveal | Hide restores masking without changing value |
+| Email Validity | Native email field | Optical envelope reveals matching validation mark | Editing clears invalid or valid mark |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
