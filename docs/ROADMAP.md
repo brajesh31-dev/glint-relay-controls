@@ -61,7 +61,7 @@ A cool-white, light-based cel-animation collection: pressure arcs, moving prisma
 50. Frame Stepper
 51. Play/Pause Motion
 52. Loop Preference
-53. Playback Speed
+53. Playback Direction
 54. Timeline Zoom
 55. Subtitle Preference
 56. Image Fit Choice
