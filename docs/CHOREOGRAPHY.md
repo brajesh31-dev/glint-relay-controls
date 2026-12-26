@@ -49,4 +49,7 @@
 | Prism Split Compare | Native range | A bright optical dividing edge slides | Both original and graded extremes fully accessible |
 | Frame Scrubber | Native discrete range | Ball, trail and exposure marker seek to an exact frame | Exact earlier poses retrievable |
 | Clip Start | Native integer range | A moving blade dims the excluded prefix | Lower start restores frames |
+| Clip End | Native integer range | A right-edge shutter masks the excluded suffix | Increasing end restores the waveform |
+| Frame Stepper | Native stepper buttons | The optical exposure iris rotates per frame | Previous restores exact earlier frame |
+| Play/Pause Motion | Native toggle button | A live light moves on a rail only when playing | Pause preserves the actual playhead |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
