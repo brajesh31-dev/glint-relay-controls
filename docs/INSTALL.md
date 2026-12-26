@@ -13,5 +13,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Lens Press Toggle | npm install @brajesh31-dev/glint-lens-press-toggle |
 | Spark Favorite | npm install @brajesh31-dev/glint-spark-favorite |
 | Orbit Bookmark | npm install @brajesh31-dev/glint-orbit-bookmark |
+| Mute Preference | npm install @brajesh31-dev/glint-mute-preference |
+| Visibility Iris | npm install @brajesh31-dev/glint-visibility-iris |
+| Lock Preference | npm install @brajesh31-dev/glint-lock-preference |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
