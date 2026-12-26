@@ -143,5 +143,6 @@ export const ITEMS=[
 {"slug": "glint-text-size", "tag": "glint-text-size", "title": "Text Size", "description": "Set a real font size in pixels and see it applied to actual text."},
 {"slug": "glint-line-spacing", "tag": "glint-line-spacing", "title": "Line Spacing", "description": "Set actual CSS line-height and see real multiline text spacing."},
 {"slug": "glint-motion-strength", "tag": "glint-motion-strength", "title": "Motion Strength", "description": "Select real preview amplitude; motion only plays on explicit activation and honors reduced motion."},
-{"slug": "glint-theme-preference", "tag": "glint-theme-preference", "title": "Theme Preference", "description": "Actual light, dark or OS preference reflected in a local preview without changing the gallery."}
+{"slug": "glint-theme-preference", "tag": "glint-theme-preference", "title": "Theme Preference", "description": "Actual light, dark or OS preference reflected in a local preview without changing the gallery."},
+{"slug": "glint-final-review", "tag": "glint-final-review", "title": "Final Review", "description": "An explicit local review gate where acknowledgment enables actual confirmation, with no external submission."}
 ];
