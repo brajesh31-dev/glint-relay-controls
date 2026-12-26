@@ -37,5 +37,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Step Interval | npm install @brajesh31-dev/glint-step-interval |
 | Paired Bound Range | npm install @brajesh31-dev/glint-paired-bound-range |
 | Hue Prism | npm install @brajesh31-dev/glint-hue-prism |
+| Saturation Beam | npm install @brajesh31-dev/glint-saturation-beam |
+| Lightness Range | npm install @brajesh31-dev/glint-lightness-range |
+| Opacity Shutter | npm install @brajesh31-dev/glint-opacity-shutter |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
