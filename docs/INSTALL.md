@@ -88,5 +88,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Number Commit | npm install @brajesh31-dev/glint-number-commit |
 | Password Iris | npm install @brajesh31-dev/glint-password-iris |
 | Email Validity | npm install @brajesh31-dev/glint-email-validity |
+| Code Entry | npm install @brajesh31-dev/glint-code-entry |
+| Date Selection | npm install @brajesh31-dev/glint-date-selection |
+| Time Selection | npm install @brajesh31-dev/glint-time-selection |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
