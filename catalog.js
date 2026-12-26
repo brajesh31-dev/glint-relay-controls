@@ -134,5 +134,8 @@ export const ITEMS=[
 {"slug": "glint-stable-table-sort", "tag": "glint-stable-table-sort", "title": "Stable Table Sort", "description": "A true stable score sort preserving equal-key source order."},
 {"slug": "glint-sortable-list", "tag": "glint-sortable-list", "title": "Sortable List", "description": "Actual three-item local order, reversible through native move buttons or drag/drop."},
 {"slug": "glint-sortable-tokens", "tag": "glint-sortable-tokens", "title": "Sortable Tokens", "description": "Select an actual token and move it horizontally without changing its identity."},
-{"slug": "glint-selected-tray", "tag": "glint-selected-tray", "title": "Selected Tray", "description": "Real native multi-selection and independent removable tray of the exact selected options."}
+{"slug": "glint-selected-tray", "tag": "glint-selected-tray", "title": "Selected Tray", "description": "Real native multi-selection and independent removable tray of the exact selected options."},
+{"slug": "glint-filter-reset", "tag": "glint-filter-reset", "title": "Filter Reset", "description": "Actual independent filter checkbox selections with one explicit clear action."},
+{"slug": "glint-keyboard-shortcut-recorder", "tag": "glint-keyboard-shortcut-recorder", "title": "Keyboard Shortcut Recorder", "description": "Records a real focused keyboard combination as text without installing global hooks."},
+{"slug": "glint-layout-density", "tag": "glint-layout-density", "title": "Layout Density", "description": "Select an actual spacing density and adjust real sample row padding and gap."}
 ];
