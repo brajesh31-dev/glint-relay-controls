@@ -63,7 +63,10 @@
     "./glint-play-pause-motion": "./controls/glint-play-pause-motion.js",
     "./glint-loop-preference": "./controls/glint-loop-preference.js",
     "./glint-playback-direction": "./controls/glint-playback-direction.js",
-    "./glint-timeline-zoom": "./controls/glint-timeline-zoom.js"
+    "./glint-timeline-zoom": "./controls/glint-timeline-zoom.js",
+    "./glint-subtitle-preference": "./controls/glint-subtitle-preference.js",
+    "./glint-image-fit-choice": "./controls/glint-image-fit-choice.js",
+    "./glint-caption-position": "./controls/glint-caption-position.js"
   },
   "files": [
     "controls",
