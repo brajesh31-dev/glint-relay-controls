@@ -71,5 +71,8 @@ export const ITEMS=[
 {"slug": "glint-breadcrumb-ray", "tag": "glint-breadcrumb-ray", "title": "Breadcrumb Ray", "description": "A local breadcrumb control emits path navigation events and shows its active path."},
 {"slug": "glint-jump-to-top", "tag": "glint-jump-to-top", "title": "Jump to Top", "description": "A native jump button scrolls an actual local article viewport to its start."},
 {"slug": "glint-step-progress", "tag": "glint-step-progress", "title": "Step Progress", "description": "Select a real active step while the optical progress line tracks it."},
-{"slug": "glint-tab-cut", "tag": "glint-tab-cut", "title": "Tab Cut", "description": "Accessible tabs with distinct real content panels and roving keyboard focus."}
+{"slug": "glint-tab-cut", "tag": "glint-tab-cut", "title": "Tab Cut", "description": "Accessible tabs with distinct real content panels and roving keyboard focus."},
+{"slug": "glint-section-index", "tag": "glint-section-index", "title": "Section Index", "description": "Select or scroll to a real local content section; the light index follows the current section."},
+{"slug": "glint-search-reveal", "tag": "glint-search-reveal", "title": "Search Reveal", "description": "A real expandable search input with actual form value and search event."},
+{"slug": "glint-modal-review", "tag": "glint-modal-review", "title": "Modal Review", "description": "A native modal confirmation that records only the user's local decision."}
 ];
