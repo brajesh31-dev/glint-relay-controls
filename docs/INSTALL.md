@@ -124,5 +124,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Undo Dismissal | npm install @brajesh31-dev/glint-undo-dismissal |
 | Status Light | npm install @brajesh31-dev/glint-status-light |
 | Linear Progress | npm install @brajesh31-dev/glint-linear-progress |
+| Circular Progress | npm install @brajesh31-dev/glint-circular-progress |
+| Milestone Progress | npm install @brajesh31-dev/glint-milestone-progress |
+| Skeleton Preference | npm install @brajesh31-dev/glint-skeleton-preference |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
