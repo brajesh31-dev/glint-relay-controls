@@ -115,4 +115,7 @@
 | Increment Rate | Native rate radios and test stepper | The sample optical readout reacts to actual chosen step | Subtract applies the same step in reverse |
 | Capacity Meter | Native occupancy range | Independent slots illuminate as occupancy grows | Lower occupancy returns slots to free |
 | Remaining Allocation | Native allocate/return buttons | Tokens move into the allocated lane | Returning tokens restores exact remaining budget |
+| Percent Ring | Native range | Ring stroke fills with actual percentage | Lower percentage retracts stroke |
+| Local Toast | Native trigger and dismiss buttons | A small light burst and toast unfold | Dismiss retracts the toast |
+| Dismiss Notice | Native dismiss and restore buttons | Notice slides out and collapses | Restore opens the same notice |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
