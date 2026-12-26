@@ -82,5 +82,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Clear Input | npm install @brajesh31-dev/glint-clear-input |
 | Character Meter | npm install @brajesh31-dev/glint-character-meter |
 | Textarea Grow | npm install @brajesh31-dev/glint-textarea-grow |
+| Live Filter | npm install @brajesh31-dev/glint-live-filter |
+| Tag Entry | npm install @brajesh31-dev/glint-tag-entry |
+| Label Commit | npm install @brajesh31-dev/glint-label-commit |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
