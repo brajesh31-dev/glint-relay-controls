@@ -119,5 +119,8 @@ export const ITEMS=[
 {"slug": "glint-dismiss-notice", "tag": "glint-dismiss-notice", "title": "Dismiss Notice", "description": "Hide a real local informational notice and restore it using native controls."},
 {"slug": "glint-undo-dismissal", "tag": "glint-undo-dismissal", "title": "Undo Dismissal", "description": "Dismiss a local notice and restore the exact last removed item and position."},
 {"slug": "glint-status-light", "tag": "glint-status-light", "title": "Status Light", "description": "Select a real local status with corresponding light color and non-color label."},
-{"slug": "glint-linear-progress", "tag": "glint-linear-progress", "title": "Linear Progress", "description": "Actual adjustable progress value rendered with a native progress semantic."}
+{"slug": "glint-linear-progress", "tag": "glint-linear-progress", "title": "Linear Progress", "description": "Actual adjustable progress value rendered with a native progress semantic."},
+{"slug": "glint-circular-progress", "tag": "glint-circular-progress", "title": "Circular Progress", "description": "A real completed-step value with native progress semantics and eight optical rays."},
+{"slug": "glint-milestone-progress", "tag": "glint-milestone-progress", "title": "Milestone Progress", "description": "Three actual independent milestones, with exact completed count and serialized choices."},
+{"slug": "glint-skeleton-preference", "tag": "glint-skeleton-preference", "title": "Skeleton Preference", "description": "Switch a real local preview between content and skeleton state; no fake fetch."}
 ];
