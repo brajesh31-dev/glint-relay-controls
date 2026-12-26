@@ -121,4 +121,7 @@
 | Undo Dismissal | Native dismiss and undo buttons | The exact restored notice slides back into place | Undo reinstates the actual original item |
 | Status Light | Native status select | Optical lamp changes state | Earlier status restores its light and label |
 | Linear Progress | Native progress increment/decrement buttons | A light blade advances along the progress rail | Decrease retracts the blade |
+| Circular Progress | Native complete/undo buttons | Discrete rays illuminate per completed step | Undo removes exactly one ray |
+| Milestone Progress | Native checkboxes | Progress rail and checkmarks illuminate | Unchecking returns actual count |
+| Skeleton Preference | Native checkbox | Optical skeleton light sweeps when chosen | Switching off restores content immediately |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
