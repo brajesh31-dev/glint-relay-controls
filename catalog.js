@@ -80,5 +80,8 @@ export const ITEMS=[
 {"slug": "glint-textarea-grow", "tag": "glint-textarea-grow", "title": "Textarea Grow", "description": "An actual multiline editor with capped auto-sizing and length indicator."},
 {"slug": "glint-live-filter", "tag": "glint-live-filter", "title": "Live Filter", "description": "A genuine case-insensitive live filter with matching local results and empty state."},
 {"slug": "glint-tag-entry", "tag": "glint-tag-entry", "title": "Tag Entry", "description": "Add and remove real tags with duplicate rejection and an exact serialized form payload."},
-{"slug": "glint-label-commit", "tag": "glint-label-commit", "title": "Label Commit", "description": "Keep a draft separate from the committed label; Apply and Discard have different effects."}
+{"slug": "glint-label-commit", "tag": "glint-label-commit", "title": "Label Commit", "description": "Keep a draft separate from the committed label; Apply and Discard have different effects."},
+{"slug": "glint-number-commit", "tag": "glint-number-commit", "title": "Number Commit", "description": "Commit only a valid integer between 0 and 100; the draft never changes the saved value until Apply."},
+{"slug": "glint-password-iris", "tag": "glint-password-iris", "title": "Password Iris", "description": "A real local password field with a reversible native visibility button."},
+{"slug": "glint-email-validity", "tag": "glint-email-validity", "title": "Email Validity", "description": "Native syntax validation with valid/invalid state and clear label; no external verification."}
 ];
