@@ -50,5 +50,8 @@ export const ITEMS=[
 {"slug": "glint-clip-start", "tag": "glint-clip-start", "title": "Clip Start", "description": "Set a real start timestamp while the left editing blade trims a filmstrip."},
 {"slug": "glint-clip-end", "tag": "glint-clip-end", "title": "Clip End", "description": "A true ending timestamp trims the right side of an illustrated waveform."},
 {"slug": "glint-frame-stepper", "tag": "glint-frame-stepper", "title": "Frame Stepper", "description": "Advance or reverse an exact frame number with a rotating exposure iris."},
-{"slug": "glint-play-pause-motion", "tag": "glint-play-pause-motion", "title": "Play/Pause Motion", "description": "A real pausable looping optical pulse, silent and idle until chosen."}
+{"slug": "glint-play-pause-motion", "tag": "glint-play-pause-motion", "title": "Play/Pause Motion", "description": "A real pausable looping optical pulse, silent and idle until chosen."},
+{"slug": "glint-loop-preference", "tag": "glint-loop-preference", "title": "Loop Preference", "description": "Enable repeat playback; an optical arrow traces and closes the loop."},
+{"slug": "glint-playback-direction", "tag": "glint-playback-direction", "title": "Playback Direction", "description": "Choose actual forward or reverse playback; the entire motion arrow flips."},
+{"slug": "glint-timeline-zoom", "tag": "glint-timeline-zoom", "title": "Timeline Zoom", "description": "Adjust a real timeline scale; ruler labels express seconds per tick."}
 ];
