@@ -127,4 +127,7 @@
 | Retry Availability Control | Native retry button | Optical retry icon and cooldown bar advance | Expiry restores availability |
 | Validation Message | Native text field | Validation mark transforms with syntax state | Editing changes the underlying validity |
 | Local Confirm | Native review/cancel/confirm buttons | Optical seal turns on actual state transitions | Cancel or Clear restores idle state |
+| Undo Local Change | Native increase and undo buttons | Optical cells restore previous state | Undo pops exactly the last saved value |
+| Confirmed Snapshot | Native select and confirm button | Confirmed optical swatch turns and changes color | Changing draft preserves prior snapshot until confirmed |
+| Draft Save | Native textarea and save button | Local sheet drops into the tray only after saving | Reset discards the unsaved draft back to saved value |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
