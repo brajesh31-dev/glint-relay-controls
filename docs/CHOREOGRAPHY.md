@@ -100,4 +100,7 @@
 | Import Text | Native file reader and clear button | The actual imported text unfolds in the reading slot | Clear removes text and invalidates in-flight reads |
 | Copy Structured Field | Native select and copy button | A light underline confirms successful browser clipboard write | Another field clears acknowledgement |
 | File Size Meter | Native file picker and clear button | Meter fills proportionally to real file size | Clear restores zero-byte state |
+| Selected File Remove | Native multiple file picker and remove buttons | Local file chips enter the tray | Removal updates exact selected-file state |
+| Countdown | Native duration select and Start/Pause/Restart buttons | Optical ring depletes with remaining time | Pause holds actual remaining time; restart refills ring |
+| Stopwatch | Native start/pause and clear buttons | Optical clock needle follows elapsed time | Pause preserves elapsed time; Clear resets the exact counter |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
