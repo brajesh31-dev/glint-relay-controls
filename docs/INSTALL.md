@@ -142,5 +142,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Filter Reset | npm install @brajesh31-dev/glint-filter-reset |
 | Keyboard Shortcut Recorder | npm install @brajesh31-dev/glint-keyboard-shortcut-recorder |
 | Layout Density | npm install @brajesh31-dev/glint-layout-density |
+| Alignment Choice | npm install @brajesh31-dev/glint-alignment-choice |
+| Border Radius | npm install @brajesh31-dev/glint-border-radius |
+| Text Size | npm install @brajesh31-dev/glint-text-size |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
