@@ -34,5 +34,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Option Chips | npm install @brajesh31-dev/glint-option-chips |
 | Category Filter | npm install @brajesh31-dev/glint-category-filter |
 | Multi-select Counter | npm install @brajesh31-dev/glint-multi-select-counter |
+| Step Interval | npm install @brajesh31-dev/glint-step-interval |
+| Paired Bound Range | npm install @brajesh31-dev/glint-paired-bound-range |
+| Hue Prism | npm install @brajesh31-dev/glint-hue-prism |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
