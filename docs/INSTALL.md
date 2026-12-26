@@ -64,5 +64,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Color Layer Reveal | npm install @brajesh31-dev/glint-color-layer-reveal |
 | Pan Position | npm install @brajesh31-dev/glint-pan-position |
 | Focus Distance | npm install @brajesh31-dev/glint-focus-distance |
+| Accordion Iris | npm install @brajesh31-dev/glint-accordion-iris |
+| Disclosure Lens | npm install @brajesh31-dev/glint-disclosure-lens |
+| Edge Drawer | npm install @brajesh31-dev/glint-edge-drawer |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
