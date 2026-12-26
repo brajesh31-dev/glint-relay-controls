@@ -100,5 +100,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Filename Edit | npm install @brajesh31-dev/glint-filename-edit |
 | Local JSON Export | npm install @brajesh31-dev/glint-local-json-export |
 | Local CSV Export | npm install @brajesh31-dev/glint-local-csv-export |
+| Import Text | npm install @brajesh31-dev/glint-import-text |
+| Copy Structured Field | npm install @brajesh31-dev/glint-copy-structured-field |
+| File Size Meter | npm install @brajesh31-dev/glint-file-size-meter |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
