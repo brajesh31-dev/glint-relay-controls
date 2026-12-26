@@ -95,5 +95,8 @@ export const ITEMS=[
 {"slug": "glint-file-type-filter", "tag": "glint-file-type-filter", "title": "File Type Filter", "description": "Choose a real MIME accept string and preview matching sample file types."},
 {"slug": "glint-filename-edit", "tag": "glint-filename-edit", "title": "Filename Edit", "description": "Edit a genuine filename basename without accessing disk; rejects invalid path characters and reserved names."},
 {"slug": "glint-local-json-export", "tag": "glint-local-json-export", "title": "Local JSON Export", "description": "Actual local Blob JSON export; the preview exactly matches downloaded bytes."},
-{"slug": "glint-local-csv-export", "tag": "glint-local-csv-export", "title": "Local CSV Export", "description": "Actual local Blob CSV export, quoted cells and formula-prefix protection."}
+{"slug": "glint-local-csv-export", "tag": "glint-local-csv-export", "title": "Local CSV Export", "description": "Actual local Blob CSV export, quoted cells and formula-prefix protection."},
+{"slug": "glint-import-text", "tag": "glint-import-text", "title": "Import Text", "description": "Read a user-selected plain text file locally with size/type validation and real imported value."},
+{"slug": "glint-copy-structured-field", "tag": "glint-copy-structured-field", "title": "Copy Structured Field", "description": "Select one actual field from a local record and copy its precise value."},
+{"slug": "glint-file-size-meter", "tag": "glint-file-size-meter", "title": "File Size Meter", "description": "Calculate actual selected file byte size against a 1 MiB limit."}
 ];
