@@ -42,7 +42,10 @@
     "./glint-multi-select-counter": "./controls/glint-multi-select-counter.js",
     "./glint-step-interval": "./controls/glint-step-interval.js",
     "./glint-paired-bound-range": "./controls/glint-paired-bound-range.js",
-    "./glint-hue-prism": "./controls/glint-hue-prism.js"
+    "./glint-hue-prism": "./controls/glint-hue-prism.js",
+    "./glint-saturation-beam": "./controls/glint-saturation-beam.js",
+    "./glint-lightness-range": "./controls/glint-lightness-range.js",
+    "./glint-opacity-shutter": "./controls/glint-opacity-shutter.js"
   },
   "files": [
     "controls",
