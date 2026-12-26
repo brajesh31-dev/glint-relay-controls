@@ -69,7 +69,10 @@
     "./glint-caption-position": "./controls/glint-caption-position.js",
     "./glint-color-layer-reveal": "./controls/glint-color-layer-reveal.js",
     "./glint-pan-position": "./controls/glint-pan-position.js",
-    "./glint-focus-distance": "./controls/glint-focus-distance.js"
+    "./glint-focus-distance": "./controls/glint-focus-distance.js",
+    "./glint-accordion-iris": "./controls/glint-accordion-iris.js",
+    "./glint-disclosure-lens": "./controls/glint-disclosure-lens.js",
+    "./glint-edge-drawer": "./controls/glint-edge-drawer.js"
   },
   "files": [
     "controls",
