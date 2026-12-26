@@ -106,5 +106,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Selected File Remove | npm install @brajesh31-dev/glint-selected-file-remove |
 | Countdown | npm install @brajesh31-dev/glint-countdown |
 | Stopwatch | npm install @brajesh31-dev/glint-stopwatch |
+| Interval Timer | npm install @brajesh31-dev/glint-interval-timer |
+| Start Time | npm install @brajesh31-dev/glint-start-time |
+| End Time | npm install @brajesh31-dev/glint-end-time |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
