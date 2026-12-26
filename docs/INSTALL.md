@@ -28,5 +28,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Fractional Rating | npm install @brajesh31-dev/glint-fractional-rating |
 | Grid Position | npm install @brajesh31-dev/glint-grid-position |
 | Compass Choice | npm install @brajesh31-dev/glint-compass-choice |
+| Choice Tokens | npm install @brajesh31-dev/glint-choice-tokens |
+| Select All Beam | npm install @brajesh31-dev/glint-select-all-beam |
+| Mixed-state Check | npm install @brajesh31-dev/glint-mixed-state-check |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
