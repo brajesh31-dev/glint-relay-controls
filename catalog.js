@@ -53,5 +53,8 @@ export const ITEMS=[
 {"slug": "glint-play-pause-motion", "tag": "glint-play-pause-motion", "title": "Play/Pause Motion", "description": "A real pausable looping optical pulse, silent and idle until chosen."},
 {"slug": "glint-loop-preference", "tag": "glint-loop-preference", "title": "Loop Preference", "description": "Enable repeat playback; an optical arrow traces and closes the loop."},
 {"slug": "glint-playback-direction", "tag": "glint-playback-direction", "title": "Playback Direction", "description": "Choose actual forward or reverse playback; the entire motion arrow flips."},
-{"slug": "glint-timeline-zoom", "tag": "glint-timeline-zoom", "title": "Timeline Zoom", "description": "Adjust a real timeline scale; ruler labels express seconds per tick."}
+{"slug": "glint-timeline-zoom", "tag": "glint-timeline-zoom", "title": "Timeline Zoom", "description": "Adjust a real timeline scale; ruler labels express seconds per tick."},
+{"slug": "glint-subtitle-preference", "tag": "glint-subtitle-preference", "title": "Subtitle Preference", "description": "A genuine caption preference. The lower-third caption moves into the illustrated frame when enabled."},
+{"slug": "glint-image-fit-choice", "tag": "glint-image-fit-choice", "title": "Image Fit Choice", "description": "Set actual contain, cover or fill on an original portrait-format SVG preview."},
+{"slug": "glint-caption-position", "tag": "glint-caption-position", "title": "Caption Position", "description": "Choose where captions sit; the original lower-third travels to the matching anchor."}
 ];
