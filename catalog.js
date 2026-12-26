@@ -101,5 +101,8 @@ export const ITEMS=[
 {"slug": "glint-file-size-meter", "tag": "glint-file-size-meter", "title": "File Size Meter", "description": "Calculate actual selected file byte size against a 1 MiB limit."},
 {"slug": "glint-selected-file-remove", "tag": "glint-selected-file-remove", "title": "Selected File Remove", "description": "Select actual local files and remove an individual file by its exact position; no upload."},
 {"slug": "glint-countdown", "tag": "glint-countdown", "title": "Countdown", "description": "Monotonic pausable countdown with real selectable duration; silent until chosen."},
-{"slug": "glint-stopwatch", "tag": "glint-stopwatch", "title": "Stopwatch", "description": "Monotonic local stopwatch with true elapsed milliseconds and explicit pause and clear."}
+{"slug": "glint-stopwatch", "tag": "glint-stopwatch", "title": "Stopwatch", "description": "Monotonic local stopwatch with true elapsed milliseconds and explicit pause and clear."},
+{"slug": "glint-interval-timer", "tag": "glint-interval-timer", "title": "Interval Timer", "description": "Real monotonic work/rest timer with explicit pause, skip and reset; no background autoplay."},
+{"slug": "glint-start-time", "tag": "glint-start-time", "title": "Start Time", "description": "Choose a valid schedule start; remaining duration before 17:00 is computed exactly."},
+{"slug": "glint-end-time", "tag": "glint-end-time", "title": "End Time", "description": "Choose a valid schedule end; elapsed duration after 09:00 is computed exactly."}
 ];
