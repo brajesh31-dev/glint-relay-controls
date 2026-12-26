@@ -21,7 +21,10 @@
     "./glint-orbit-bookmark": "./controls/glint-orbit-bookmark.js",
     "./glint-mute-preference": "./controls/glint-mute-preference.js",
     "./glint-visibility-iris": "./controls/glint-visibility-iris.js",
-    "./glint-lock-preference": "./controls/glint-lock-preference.js"
+    "./glint-lock-preference": "./controls/glint-lock-preference.js",
+    "./glint-rewind-action": "./controls/glint-rewind-action.js",
+    "./glint-keyboard-motion-preference": "./controls/glint-keyboard-motion-preference.js",
+    "./glint-reset-lens": "./controls/glint-reset-lens.js"
   },
   "files": [
     "controls",
