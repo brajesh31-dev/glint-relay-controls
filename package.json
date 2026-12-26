@@ -30,7 +30,10 @@
     "./glint-segmented-spectrum": "./controls/glint-segmented-spectrum.js",
     "./glint-dropdown-beam": "./controls/glint-dropdown-beam.js",
     "./glint-color-swatch-relay": "./controls/glint-color-swatch-relay.js",
-    "./glint-star-rating-burst": "./controls/glint-star-rating-burst.js"
+    "./glint-star-rating-burst": "./controls/glint-star-rating-burst.js",
+    "./glint-fractional-rating": "./controls/glint-fractional-rating.js",
+    "./glint-grid-position": "./controls/glint-grid-position.js",
+    "./glint-compass-choice": "./controls/glint-compass-choice.js"
   },
   "files": [
     "controls",
