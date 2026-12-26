@@ -85,4 +85,7 @@
 | Number Commit | Native number field and commit button | Committed optical readout rolls | Escape discards draft without changing saved value |
 | Password Iris | Native password input and toggle | Optical iris separates on reveal | Hide restores masking without changing value |
 | Email Validity | Native email field | Optical envelope reveals matching validation mark | Editing clears invalid or valid mark |
+| Code Entry | Native numeric-mode text input | Cell color changes with actual digits and completion | Deletion clears cells |
+| Date Selection | Native date field | Calendar leaf flips to the new day | Earlier date restores previous calendar state |
+| Time Selection | Native time field | Clock hands rotate with the chosen time | Returning prior time restores exact hand positions |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
