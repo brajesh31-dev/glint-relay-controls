@@ -99,7 +99,10 @@
     "./glint-time-selection": "./controls/glint-time-selection.js",
     "./glint-search-query": "./controls/glint-search-query.js",
     "./glint-text-case": "./controls/glint-text-case.js",
-    "./glint-copy-text": "./controls/glint-copy-text.js"
+    "./glint-copy-text": "./controls/glint-copy-text.js",
+    "./glint-file-picker": "./controls/glint-file-picker.js",
+    "./glint-file-drop-target": "./controls/glint-file-drop-target.js",
+    "./glint-file-type-filter": "./controls/glint-file-type-filter.js"
   },
   "files": [
     "controls",
