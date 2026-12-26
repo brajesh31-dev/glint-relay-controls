@@ -89,5 +89,8 @@ export const ITEMS=[
 {"slug": "glint-time-selection", "tag": "glint-time-selection", "title": "Time Selection", "description": "Set a real local time; analog clock hands reflect the exact minute."},
 {"slug": "glint-search-query", "tag": "glint-search-query", "title": "Search Query", "description": "Submit a real edited query, emitted as a local event without network calls."},
 {"slug": "glint-text-case", "tag": "glint-text-case", "title": "Text Case", "description": "Transform real editable text to original, lower or upper case, keeping the source unchanged."},
-{"slug": "glint-copy-text", "tag": "glint-copy-text", "title": "Copy Text", "description": "Actual user-initiated browser clipboard copy with explicit success or unavailable state."}
+{"slug": "glint-copy-text", "tag": "glint-copy-text", "title": "Copy Text", "description": "Actual user-initiated browser clipboard copy with explicit success or unavailable state."},
+{"slug": "glint-file-picker", "tag": "glint-file-picker", "title": "File Picker", "description": "Choose an actual local file and inspect its name and byte size, without uploading anything."},
+{"slug": "glint-file-drop-target", "tag": "glint-file-drop-target", "title": "File Drop Target", "description": "Real local drag/drop or native browse. Exposes the selected File object without network transport."},
+{"slug": "glint-file-type-filter", "tag": "glint-file-type-filter", "title": "File Type Filter", "description": "Choose a real MIME accept string and preview matching sample file types."}
 ];
