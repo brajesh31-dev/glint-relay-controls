@@ -49,5 +49,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Volume Preference | npm install @brajesh31-dev/glint-volume-preference |
 | Speed Selector | npm install @brajesh31-dev/glint-speed-selector |
 | Aspect Ratio Choice | npm install @brajesh31-dev/glint-aspect-ratio-choice |
+| Prism Split Compare | npm install @brajesh31-dev/glint-prism-split-compare |
+| Frame Scrubber | npm install @brajesh31-dev/glint-frame-scrubber |
+| Clip Start | npm install @brajesh31-dev/glint-clip-start |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
