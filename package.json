@@ -153,7 +153,8 @@
     "./glint-text-size": "./controls/glint-text-size.js",
     "./glint-line-spacing": "./controls/glint-line-spacing.js",
     "./glint-motion-strength": "./controls/glint-motion-strength.js",
-    "./glint-theme-preference": "./controls/glint-theme-preference.js"
+    "./glint-theme-preference": "./controls/glint-theme-preference.js",
+    "./glint-final-review": "./controls/glint-final-review.js"
   },
   "files": [
     "controls",
