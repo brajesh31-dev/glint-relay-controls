@@ -88,4 +88,7 @@
 | Code Entry | Native numeric-mode text input | Cell color changes with actual digits and completion | Deletion clears cells |
 | Date Selection | Native date field | Calendar leaf flips to the new day | Earlier date restores previous calendar state |
 | Time Selection | Native time field | Clock hands rotate with the chosen time | Returning prior time restores exact hand positions |
+| Search Query | Native search field and submit button | An optical arrow launches at submission | Editing does not alter the committed query until submitted |
+| Text Case | Native text and radio inputs | Output is revealed by a light cut | Original restores the exact source string |
+| Copy Text | Native text and copy button | Second optical copy sheet shifts only after success | Editing resets the acknowledgement |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
