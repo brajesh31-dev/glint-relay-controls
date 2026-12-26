@@ -1,0 +1,17 @@
+{
+  "name": "@brajesh31-dev/glint-relay-controls",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Original light-based cel-animation web controls",
+  "license": "MIT",
+  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/glint-relay-controls.git"},
+  "exports": {
+    "./glint-relay-switch":"./controls/glint-relay-switch.js",
+    "./glint-arc-clamp-checkbox":"./controls/glint-arc-clamp-checkbox.js",
+    "./glint-prism-seek":"./controls/glint-prism-seek.js"
+  },
+  "files":["controls","README.md","LICENSE","NOTICE.md","docs","catalog.js","index.html","demo.html","gallery.css","gallery.js","LLM.txt"],
+  "scripts":{"check":"node tests/check.mjs","test":"node tests/browser.mjs","pack:release":"node scripts/pack-release.mjs"},
+  "devDependencies":{"playwright":"1.58.2"}
+}
