@@ -131,5 +131,8 @@ export const ITEMS=[
 {"slug": "glint-draft-save", "tag": "glint-draft-save", "title": "Draft Save", "description": "Explicit local-storage save, with no automatic persistence and truthful unavailable state."},
 {"slug": "glint-draft-discard", "tag": "glint-draft-discard", "title": "Draft Discard", "description": "Restore a real edited draft to its original snapshot only on explicit discard."},
 {"slug": "glint-sort-direction", "tag": "glint-sort-direction", "title": "Sort Direction", "description": "Native sort toggle with an actual ascending/descending local dataset."},
-{"slug": "glint-stable-table-sort", "tag": "glint-stable-table-sort", "title": "Stable Table Sort", "description": "A true stable score sort preserving equal-key source order."}
+{"slug": "glint-stable-table-sort", "tag": "glint-stable-table-sort", "title": "Stable Table Sort", "description": "A true stable score sort preserving equal-key source order."},
+{"slug": "glint-sortable-list", "tag": "glint-sortable-list", "title": "Sortable List", "description": "Actual three-item local order, reversible through native move buttons or drag/drop."},
+{"slug": "glint-sortable-tokens", "tag": "glint-sortable-tokens", "title": "Sortable Tokens", "description": "Select an actual token and move it horizontally without changing its identity."},
+{"slug": "glint-selected-tray", "tag": "glint-selected-tray", "title": "Selected Tray", "description": "Real native multi-selection and independent removable tray of the exact selected options."}
 ];
