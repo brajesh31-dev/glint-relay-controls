@@ -98,5 +98,8 @@ export const ITEMS=[
 {"slug": "glint-local-csv-export", "tag": "glint-local-csv-export", "title": "Local CSV Export", "description": "Actual local Blob CSV export, quoted cells and formula-prefix protection."},
 {"slug": "glint-import-text", "tag": "glint-import-text", "title": "Import Text", "description": "Read a user-selected plain text file locally with size/type validation and real imported value."},
 {"slug": "glint-copy-structured-field", "tag": "glint-copy-structured-field", "title": "Copy Structured Field", "description": "Select one actual field from a local record and copy its precise value."},
-{"slug": "glint-file-size-meter", "tag": "glint-file-size-meter", "title": "File Size Meter", "description": "Calculate actual selected file byte size against a 1 MiB limit."}
+{"slug": "glint-file-size-meter", "tag": "glint-file-size-meter", "title": "File Size Meter", "description": "Calculate actual selected file byte size against a 1 MiB limit."},
+{"slug": "glint-selected-file-remove", "tag": "glint-selected-file-remove", "title": "Selected File Remove", "description": "Select actual local files and remove an individual file by its exact position; no upload."},
+{"slug": "glint-countdown", "tag": "glint-countdown", "title": "Countdown", "description": "Monotonic pausable countdown with real selectable duration; silent until chosen."},
+{"slug": "glint-stopwatch", "tag": "glint-stopwatch", "title": "Stopwatch", "description": "Monotonic local stopwatch with true elapsed milliseconds and explicit pause and clear."}
 ];
