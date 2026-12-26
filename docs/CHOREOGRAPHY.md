@@ -34,4 +34,7 @@
 | Step Interval | Native stepped range | Moving carrier with light tick cells | Keyboard/drag moves backward |
 | Paired Bound Range | Two native ranges | Beam extends between endpoints | Preserves minimum interval |
 | Hue Prism | Native hue range | Prism light changes with hue | Hue changes continuously |
+| Saturation Beam | Native range | Saturation of light changes | Desaturates at zero |
+| Lightness Range | Native range | Sphere lightness changes | Dark-to-light value |
+| Opacity Shutter | Native stepped range | Actual overlay transparency | Opacity decreases to zero |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
