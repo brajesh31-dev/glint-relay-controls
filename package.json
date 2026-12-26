@@ -81,7 +81,10 @@
     "./glint-breadcrumb-ray": "./controls/glint-breadcrumb-ray.js",
     "./glint-jump-to-top": "./controls/glint-jump-to-top.js",
     "./glint-step-progress": "./controls/glint-step-progress.js",
-    "./glint-tab-cut": "./controls/glint-tab-cut.js"
+    "./glint-tab-cut": "./controls/glint-tab-cut.js",
+    "./glint-section-index": "./controls/glint-section-index.js",
+    "./glint-search-reveal": "./controls/glint-search-reveal.js",
+    "./glint-modal-review": "./controls/glint-modal-review.js"
   },
   "files": [
     "controls",
