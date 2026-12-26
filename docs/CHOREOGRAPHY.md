@@ -139,4 +139,7 @@
 | Filter Reset | Native checkboxes and reset button | Optical rewind changes only real filter state | Selection remains freely reversible |
 | Keyboard Shortcut Recorder | Native record/clear buttons and local key handling | Keycaps appear from actual recorded keys | Escape cancels recording and Clear removes value |
 | Layout Density | Native radio group | Rows compress or expand with the density setting | Earlier setting restores exact previous spacing |
+| Alignment Choice | Native radio group | Alignment marker slides to the actual text anchor | Earlier choice restores alignment |
+| Border Radius | Native range | Optical tile corners morph between sharp and round | Smaller radius restores sharp corners |
+| Text Size | Native range | The optical wordmark scales to its actual font size | Lower size restores earlier dimensions |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
