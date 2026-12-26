@@ -122,5 +122,8 @@ export const ITEMS=[
 {"slug": "glint-linear-progress", "tag": "glint-linear-progress", "title": "Linear Progress", "description": "Actual adjustable progress value rendered with a native progress semantic."},
 {"slug": "glint-circular-progress", "tag": "glint-circular-progress", "title": "Circular Progress", "description": "A real completed-step value with native progress semantics and eight optical rays."},
 {"slug": "glint-milestone-progress", "tag": "glint-milestone-progress", "title": "Milestone Progress", "description": "Three actual independent milestones, with exact completed count and serialized choices."},
-{"slug": "glint-skeleton-preference", "tag": "glint-skeleton-preference", "title": "Skeleton Preference", "description": "Switch a real local preview between content and skeleton state; no fake fetch."}
+{"slug": "glint-skeleton-preference", "tag": "glint-skeleton-preference", "title": "Skeleton Preference", "description": "Switch a real local preview between content and skeleton state; no fake fetch."},
+{"slug": "glint-retry-availability-control", "tag": "glint-retry-availability-control", "title": "Retry Availability Control", "description": "A genuine local retry-event button with a monotonic three-second cooldown, no network request."},
+{"slug": "glint-validation-message", "tag": "glint-validation-message", "title": "Validation Message", "description": "Actual required identifier validation, with precise native form validity and readable feedback."},
+{"slug": "glint-local-confirm", "tag": "glint-local-confirm", "title": "Local Confirm", "description": "A real inline review, confirm and cancel state machine without external action."}
 ];
