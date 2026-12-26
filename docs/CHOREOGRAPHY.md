@@ -37,4 +37,7 @@
 | Saturation Beam | Native range | Saturation of light changes | Desaturates at zero |
 | Lightness Range | Native range | Sphere lightness changes | Dark-to-light value |
 | Opacity Shutter | Native stepped range | Actual overlay transparency | Opacity decreases to zero |
+| Contrast Slider | Native range | Actual text contrast changes | Exact ratio follows shade |
+| Zoom Lens | Native range | Magnified cel art | Zoom out scales down |
+| Quantity Stepper | Native buttons | Filled packets rise | Decrement retracts packet |
 Reduced motion suppresses transitions while preserving the same form value and visual state.
