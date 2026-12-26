@@ -136,5 +136,8 @@ Copy one JS module and import it from a native module script. No asset folders o
 | Draft Discard | npm install @brajesh31-dev/glint-draft-discard |
 | Sort Direction | npm install @brajesh31-dev/glint-sort-direction |
 | Stable Table Sort | npm install @brajesh31-dev/glint-stable-table-sort |
+| Sortable List | npm install @brajesh31-dev/glint-sortable-list |
+| Sortable Tokens | npm install @brajesh31-dev/glint-sortable-tokens |
+| Selected Tray | npm install @brajesh31-dev/glint-selected-tray |
 
 After verified publication, configure @brajesh31-dev to use https://npm.pkg.github.com. Umbrella: npm install @brajesh31-dev/glint-relay-controls. No npmjs staging or publication.
