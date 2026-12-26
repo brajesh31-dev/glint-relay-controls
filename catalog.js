@@ -104,5 +104,8 @@ export const ITEMS=[
 {"slug": "glint-stopwatch", "tag": "glint-stopwatch", "title": "Stopwatch", "description": "Monotonic local stopwatch with true elapsed milliseconds and explicit pause and clear."},
 {"slug": "glint-interval-timer", "tag": "glint-interval-timer", "title": "Interval Timer", "description": "Real monotonic work/rest timer with explicit pause, skip and reset; no background autoplay."},
 {"slug": "glint-start-time", "tag": "glint-start-time", "title": "Start Time", "description": "Choose a valid schedule start; remaining duration before 17:00 is computed exactly."},
-{"slug": "glint-end-time", "tag": "glint-end-time", "title": "End Time", "description": "Choose a valid schedule end; elapsed duration after 09:00 is computed exactly."}
+{"slug": "glint-end-time", "tag": "glint-end-time", "title": "End Time", "description": "Choose a valid schedule end; elapsed duration after 09:00 is computed exactly."},
+{"slug": "glint-time-window", "tag": "glint-time-window", "title": "Time Window", "description": "Select a valid start/end pair with exact native time limits and minute duration."},
+{"slug": "glint-date-range", "tag": "glint-date-range", "title": "Date Range", "description": "Select an actual chronological date pair and calculate inclusive days."},
+{"slug": "glint-duration-stepper", "tag": "glint-duration-stepper", "title": "Duration Stepper", "description": "A bounded native button stepper for exact 15-minute increments up to two hours."}
 ];
